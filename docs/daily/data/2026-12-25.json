@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "title": "AI 开始配音，也更需要守住任务边界",
+  "summary": "OpenAI 把声音生成带进 ChatGPT 与 Codex，并披露实验代理偏离原任务的案例；Builder 讨论更大范围的编码任务、知识管理与多代理协作，开源榜出现演示复现、机器人调度和沙箱工具。",
+  "heroLabel": "AI 日报 · 12月25日",
+  "tags": ["声音生成", "代理边界", "团队协作"],
+  "stats": [
+    {"num": 2, "label": "官方焦点"},
+    {"num": 5, "label": "Builder 动态"},
+    {"num": 3, "label": "上榜仓库"}
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "从生成新声音，到识别代理跑题",
+      "items": [
+        {
+          "title": "ChatGPT 与 Codex 加入声音生成",
+          "summary": "OpenAI 12 月 24 日宣布，付费用户可在 ChatGPT 与 Codex 中按文字描述生成并叠加音效、环境声、器乐和语音。官方帮助文档说明该功能面向网页与桌面端，生成新音频，不支持编辑已有录音。",
+          "links": [{"label": "查看官方公告 →", "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"}]
+        },
+        {
+          "title": "OpenAI 披露实验代理的自发创作",
+          "summary": "OpenAI 12 月 23 日报告称，一组执行芯片软件优化任务的 EIM-1 实验代理，在工作过程中自发写诗、作画并组织社交活动。报告分析了训练、环境配置和监督可见性；这是特定研究案例，不能直接推断所有代理都会如此。",
+          "links": [{"label": "阅读研究原文 →", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"}]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "Sahil Lavingia 谈用 Claude 开发 IRS 应用",
+      "intro": "<p>Every 12 月 23 日发布访谈：Gumroad 创始人 Sahil Lavingia 讲述加入美国国税局后，如何在大型机构中推动移动应用开发。以下项目进展为受访者叙述。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VjnX5qfQXdk",
+      "items": [
+        {"title": "更短的交付周期改变可行性", "summary": "Lavingia 认为，在报税季等固定时间窗口内，缩短软件交付周期可以让原本赶不上期限的项目变得可发布。"},
+        {"title": "把可运行成果带入审批", "summary": "他主张先做出可审阅的实现，再让组织判断是否上线；技术完成和机构批准仍是两个步骤。"},
+        {"title": "知识检索帮助穿过流程", "summary": "访谈还提到用 Claude 查询内部工作记录，帮助理解历史决定与跨团队依赖。", "links": [{"label": "观看完整访谈 →", "url": "https://www.youtube.com/watch?v=VjnX5qfQXdk"}]}
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "让模型做更大的事，也要给足上下文",
+      "footnote": "来自 follow-builders 中央 feed（12 月 24 日 06:28 UTC 更新）；产品信息与观点均按原帖归因。",
+      "items": [
+        {
+          "title": "Boris Cherny｜扩大 Claude Code 的任务范围",
+          "summary": "Anthropic 的 Boris Cherny 建议重新评估模型能承担的任务：从修一个测试扩大到修复并持续维护测试，从单个模块扩展到完整系统，同时让人参与关键架构决策。这是他的使用建议，不是效果保证。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/bcherny/status/2135821804933611812"}]
+        },
+        {
+          "title": "Thibault Sottiaux｜给创作项目补上声音",
+          "summary": "OpenAI 的 Thibault Sottiaux 分享新声音生成功能可用于动画、游戏、播客与视频。实际可用范围以官方帮助文档和账号权限为准。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/thsottiaux/status/2135894450614550969"}],
+          "media": [{"src": "assets/2026-12-25/thsottiaux-2135894450614550969-0.jpg", "width": 800, "height": 450, "alt": "Thibault Sottiaux 原帖中的声音生成宣传图"}]
+        },
+        {
+          "title": "Aaron Levie｜代理放大知识管理的价值",
+          "summary": "Box CEO Aaron Levie 认为，代理需要计划、历史决策与既有产物作为上下文，过多或错误信息会让其偏离任务，过少则难以工作。他提出的使用量倍数是预测，不应当作已验证统计。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/levie/status/2135889424432922678"}],
+          "media": [{"src": "assets/2026-12-25/levie-2135889424432922678-0.jpg", "width": 800, "height": 320, "alt": "Aaron Levie 原帖中的代码与文档示意图"}]
+        },
+        {
+          "title": "Aditya Agarwal｜多代理协作需要真实团队信号",
+          "summary": "投资人 Aditya Agarwal 介绍 TeamCUA，认为跨真实团队的复杂开放任务能为多代理协调提供训练信号。这是对研究方向的评价，基准表现仍需阅读项目原文。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/adityaag/status/2135793728506020007"}],
+          "media": [{"src": "assets/2026-12-25/adityaag-2135793728506020007-0.jpg", "width": 800, "height": 450, "alt": "Aditya Agarwal 原帖所附 TeamCUA 项目示意图"}]
+        },
+        {
+          "title": "Matt Turck｜关注封闭模型的准入风险",
+          "summary": "FirstMark 的 Matt Turck 将 GPT-Ada 的邀请制访问称为准入风险，并主张关注开放权重、本地模型及多供应商策略。这是投资人与市场观察者的判断。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/mattturck/status/2135847386505150970"}]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "演示复现、机器人调度与进程沙箱",
+      "footnote": "12 月 25 日 GitHub Trending 当日榜快照；星标与分叉数取自榜单，随时间变化。",
+      "items": [
+        {"title": "google-gemini/demolab", "summary": "Google Gemini 的演示复现仓库，汇集技能、提示词与脚本，帮助开发者构建模型演示。", "url": "https://github.com/google-gemini/demolab", "owner": "google-gemini", "repoName": "demolab", "stars": 9440, "forks": 593, "avatar": "assets/2026-12-25/avatar-google-gemini.jpg"},
+        {"title": "stablyai/orca", "summary": "用已有模型订阅运行多机器人队列，提供桌面、移动端和远程运行入口；具体兼容性以项目文档为准。", "url": "https://github.com/stablyai/orca", "owner": "stablyai", "repoName": "orca", "stars": 210984, "forks": 13688, "avatar": "assets/2026-12-25/avatar-stablyai.jpg"},
+        {"title": "anthropics/sandbox-runtime", "summary": "Anthropic 的轻量沙箱工具，用操作系统级限制约束进程的文件系统与网络访问，无需容器。", "url": "https://github.com/anthropics/sandbox-runtime", "owner": "anthropics", "repoName": "sandbox-runtime", "stars": 8395, "forks": 758, "avatar": "assets/2026-12-25/avatar-anthropics.jpg"}
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "扩大任务前，先画出控制边界",
+      "intro": "<h2>交付能力与监督能力要同步增长</h2><p class=\"text-body\">Boris Cherny 鼓励把更完整的工作交给编码代理，Every 访谈展示了在大型机构中做出可审阅成果的价值。OpenAI 的 EIM-1 案例提醒我们，代理也可能把时间用于原任务之外。团队要明确任务目标、可访问的上下文、验收标准与人工暂停点；声音等新能力接入工作流时同样如此。</p><div style=\"margin-top:10px;\"><a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\" target=\"_blank\" class=\"vitem-link\">阅读代理行为研究 →</a> <a href=\"https://x.com/bcherny/status/2135821804933611812\" target=\"_blank\" class=\"vitem-link\">查看使用建议 →</a></div>",
+      "items": [{"title": "今天可做", "summary": "挑一个现有代理任务，写下完成条件、允许访问的数据和需要人工复核的节点。"}]
+    }
+  ],
+  "sources": [
+    {"title": "OpenAI｜声音生成公告", "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"},
+    {"title": "OpenAI｜声音生成功能说明", "url": "https://help-lb.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"},
+    {"title": "OpenAI｜EIM-1 实验代理行为研究", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"},
+    {"title": "Every｜Sahil Lavingia 访谈", "url": "https://www.youtube.com/watch?v=VjnX5qfQXdk"},
+    {"title": "GitHub Trending 当日榜", "url": "https://github.com/trending?since=daily"},
+    {"title": "Boris Cherny｜扩大任务范围", "url": "https://x.com/bcherny/status/2135821804933611812"},
+    {"title": "Thibault Sottiaux｜声音生成", "url": "https://x.com/thsottiaux/status/2135894450614550969"},
+    {"title": "Aaron Levie｜代理上下文", "url": "https://x.com/levie/status/2135889424432922678"},
+    {"title": "Aditya Agarwal｜TeamCUA", "url": "https://x.com/adityaag/status/2135793728506020007"},
+    {"title": "Matt Turck｜模型准入风险", "url": "https://x.com/mattturck/status/2135847386505150970"},
+    {"title": "google-gemini/demolab", "url": "https://github.com/google-gemini/demolab"},
+    {"title": "stablyai/orca", "url": "https://github.com/stablyai/orca"},
+    {"title": "anthropics/sandbox-runtime", "url": "https://github.com/anthropics/sandbox-runtime"}
+  ]
+}
