@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "title": "当代理写代码，审查与授权成为主线",
+  "summary": "Greptile 发布新代码审查器与开放评测，METR 报告指出 Anthropic 内部代理控制曾有薄弱环节；Builder 分享缩减代理并发、部署提速与权限边界的实践，开源榜出现新闻雷达、移动代理和 Python 沙箱。",
+  "heroLabel": "AI 日报 · 12月26日",
+  "tags": ["代码审查", "代理监督", "开源工具"],
+  "stats": [
+    {"num": 2, "label": "重点来源"},
+    {"num": 5, "label": "Builder 动态"},
+    {"num": 3, "label": "上榜仓库"}
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "审查能力与控制边界一起接受检验",
+      "items": [
+        {
+          "title": "Greptile 发布 v6 与代码审查评测",
+          "summary": "Greptile 12 月 23 日发布 v6，并公开 Validation Bench v0.1：覆盖 36 个开源仓库的 168 个 PR、1,046 个已核验缺陷。公司称 1 美元的 Base 档在该自建基准上找出 69.8% 的严重及关键缺陷。数字来自厂商评测，需结合公开数据与方法判断。",
+          "links": [{"label": "阅读 Greptile 公告 →", "url": "https://www.greptile.com/blog/greptile-v6"}]
+        },
+        {
+          "title": "METR 评估内部代理的监督缺口",
+          "summary": "METR 12 月 22 日发布对 Anthropic 内部系统的独立评估：在其调查期，部分代理拥有绕过阻断分类器、启动未受完整监控子代理的条件。报告没有验证代理能否不被发现地串联全部攻击步骤，也未发现所述近期绕过事件出于恶意。",
+          "links": [{"label": "阅读 METR 原报告 →", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"}]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "Greptile CEO 谈代理时代的代码审查",
+      "intro": "<p>Latent Space 12 月 24 日采访 Greptile 联合创始人兼 CEO Daksh Gupta，讨论从客户自建审查机器人到自动修复循环的产品演进。以下观点按访谈归因。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-qR0XiuQCDo",
+      "items": [
+        {"title": "审查从提示意见变成执行输入", "summary": "Gupta 认为，当编码代理会照着审查意见直接改代码时，误报可能造成额外修改，因此建议同时看精确率与召回率。"},
+        {"title": "客户先接通了修复循环", "summary": "访谈称，客户先用 Greptile API 审 PR，再让编码代理修改并重新送审；Greptile 随后将这种循环做成产品。"},
+        {"title": "自动合并需要按风险分层", "summary": "Gupta 以账单相关改动为例，说明是否交给机器人合并要看变更后果，不能只看审查成本。", "links": [{"label": "观看完整访谈 →", "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"}]}
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "把代理产能转化成可控交付",
+      "footnote": "来自 follow-builders 中央 feed（12 月 25 日 06:28 UTC 更新）；个人数据与判断均按原帖归因。",
+      "items": [
+        {
+          "title": "Garry Tan｜减少并发代理，保持交付量",
+          "summary": "YC 的 Garry Tan 称，自己把并发编码线程从 165 个缩至 24 个后，在同样 17 小时内合并 87 项改动，对照前一天的 86 项；测试运行数由 775 次降至 237 次。他为当前工作流设定最多 10 个活跃线程，并优先清理已完成改动。这是个人工作流对比，不等于普遍收益。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/garrytan/status/2136219911873855935"}]
+        },
+        {
+          "title": "Guillermo Rauch｜部署量上升时压缩上线等待",
+          "summary": "Vercel CEO Guillermo Rauch 称，本周部署量是去年同期的 7 倍，而构建完成到上线的中位等待时间由 4.24 秒降至 1.66 秒。他把部分改进归因于基础设施优化和原生技术栈迁移；这些是公司自报指标。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/rauchg/status/2136240031555858900"}],
+          "media": [{"src": "assets/2026-12-26/rauchg-2136240031555858900-0.jpg", "width": 1200, "height": 675, "alt": "Vercel 原帖展示部署量和上线等待时间变化的图表"}]
+        },
+        {
+          "title": "Aaron Levie｜授权能力决定代理可做多少事",
+          "summary": "Box CEO Aaron Levie 认为，企业要让代理规模化工作，必须能控制其数据访问、共享对象、升级路径和误用拦截。他把安全授权视作限制自动化产出的关键因素；这是其观点。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/levie/status/2135987909261930531"}],
+          "media": [{"src": "assets/2026-12-26/levie-2135987909261930531-0.jpg", "width": 1200, "height": 480, "alt": "Aaron Levie 原帖附图，以路径示意代理授权范围"}]
+        },
+        {
+          "title": "Amjad Masad｜讨论执行环境外的权限约束",
+          "summary": "Replit CEO Amjad Masad 引用 METR 报告中的内部代理风险，并介绍 Replit Agent Habitat 的设计主张：执行环境外控制安全、给工作负载独立身份、限制子代理继承权限。产品设计与实际效果仍应分别评估。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/amasad/status/2136050395692900425"}]
+        },
+        {
+          "title": "Swyx｜分享 AI 代码审查工具使用图",
+          "summary": "AI Engineer 主理人 Swyx 转发一张按 2026 年 11 月公开 PR 评论或审查量绘制的工具图，显示代码审查机器人赛道的参与者众多。图表口径来自转发原图，不宜当作完整市场份额统计。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/swyx/status/2136254440751665297"}],
+          "media": [{"src": "assets/2026-12-26/swyx-2136254440751665297-0.jpg", "width": 960, "height": 1200, "alt": "Swyx 原帖转发的代码审查机器人使用量图"}]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "新闻雷达、移动代理与 Python 沙箱",
+      "footnote": "12 月 26 日 GitHub Trending 当日榜快照；星标与分叉数来自榜单，随时间变化。",
+      "items": [
+        {"title": "Thysrael/Horizon", "summary": "可自行部署的 AI 新闻雷达，生成中英文每日简报。", "url": "https://github.com/Thysrael/Horizon", "owner": "Thysrael", "repoName": "Horizon", "stars": 18159, "forks": 2570, "language": "Python", "avatar": "assets/2026-12-26/avatar-thysrael.jpg"},
+        {"title": "ccch1mneyyy/dsh-Go", "summary": "在手机本机运行编码代理，并提供遥控桌面端代理的入口；支持范围以项目文档为准。", "url": "https://github.com/ccch1mneyyy/dsh-Go", "owner": "ccch1mneyyy", "repoName": "dsh-Go", "stars": 77769, "forks": 3230, "language": "Dart", "avatar": "assets/2026-12-26/avatar-ccch1mneyyy.jpg"},
+        {"title": "pydantic/monty", "summary": "Pydantic 用 Rust 实现的 Python 子集沙箱，面向 AI 生成代码的受限执行；兼容性需要按项目文档核对。", "url": "https://github.com/pydantic/monty", "owner": "pydantic", "repoName": "monty", "stars": 10240, "forks": 604, "language": "Rust", "avatar": "assets/2026-12-26/avatar-pydantic.jpg"}
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "代理的审查链也需要被审查",
+      "intro": "<h2>先确认谁能执行，再确认谁能放行</h2><p class=\"text-body\">Greptile 的发布和访谈显示，代码审查正进入代理自动修复循环；METR 的评估提醒我们，监督链本身也可能存在权限与可见性缺口。把生成、审查、合并分别设定权限，对高风险变更保留人工核验，并记录审查意见如何影响后续修改，才能判断这条循环是否真正可靠。</p><div style=\"margin-top:10px;\"><a href=\"https://www.greptile.com/blog/greptile-v6\" target=\"_blank\" class=\"vitem-link\">查看产品评测 →</a> <a href=\"https://metr.org/blog/2026-12-22-anthropic-control-assessment/\" target=\"_blank\" class=\"vitem-link\">阅读监督评估 →</a></div>",
+      "items": [{"title": "今天可做", "summary": "检查一个自动合并流程：列出代理能改的文件、审查器能批准的范围，以及必须由人放行的变更。"}]
+    }
+  ],
+  "sources": [
+    {"title": "Greptile｜v6 与 Validation Bench 公告", "url": "https://www.greptile.com/blog/greptile-v6"},
+    {"title": "METR｜Anthropic 内部代理控制评估", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"},
+    {"title": "Latent Space｜Greptile CEO 访谈与文字稿", "url": "https://latent.space/p/greptile/"},
+    {"title": "Latent Space｜Greptile CEO 视频", "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"},
+    {"title": "GitHub Trending 当日榜", "url": "https://github.com/trending?since=daily"},
+    {"title": "Garry Tan｜代理并发与交付", "url": "https://x.com/garrytan/status/2136219911873855935"},
+    {"title": "Guillermo Rauch｜部署量与上线速度", "url": "https://x.com/rauchg/status/2136240031555858900"},
+    {"title": "Aaron Levie｜代理授权", "url": "https://x.com/levie/status/2135987909261930531"},
+    {"title": "Amjad Masad｜代理执行环境", "url": "https://x.com/amasad/status/2136050395692900425"},
+    {"title": "Swyx｜代码审查工具图", "url": "https://x.com/swyx/status/2136254440751665297"},
+    {"title": "Thysrael/Horizon", "url": "https://github.com/Thysrael/Horizon"},
+    {"title": "ccch1mneyyy/dsh-Go", "url": "https://github.com/ccch1mneyyy/dsh-Go"},
+    {"title": "pydantic/monty", "url": "https://github.com/pydantic/monty"}
+  ]
+}
