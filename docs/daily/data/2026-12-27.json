@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "title": "从创作实验到可交付作品",
+  "summary": "Google 回顾与日本创作者的生成式 AI 合作，Agent Sprite Forge 把角色素材扩展为浏览器可玩游戏；Builder 讨论项目迭代、验收与代理团队复盘，开源榜关注设计系统、代理评估和编码代理界面。",
+  "heroLabel": "AI 日报 · 12月27日",
+  "tags": ["AI 创作", "项目验收", "开源工具"],
+  "stats": [
+    {"num": 2, "label": "今日要点"},
+    {"num": 4, "label": "Builder 动态"},
+    {"num": 3, "label": "上榜仓库"}
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "创作能力继续向完整作品延伸",
+      "items": [
+        {
+          "title": "Google 回顾日本创作者合作",
+          "summary": "Google 12 月 23 日介绍其 2026 年与日本电视、博物馆、游戏及艺术机构的合作：伙伴使用 Veo、Lyria、Gemini 等工具尝试影像、音乐和互动表达。文章同时强调创作者权益和 SynthID 验证；这些是 Google 报告的合作案例，不代表所有作品都已采用相同流程。",
+          "links": [{"label": "阅读 Google 原文 →", "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"}]
+        },
+        {
+          "title": "Agent Sprite Forge 发布可玩游戏流程",
+          "summary": "Agent Sprite Forge 的 v1.0 于 12 月 24 日发布。项目文档称，代理技能可从角色静帧、动作和地图进一步生成单个 HTML 文件中的浏览器可玩场景；仓库展示首领战、横向关卡和俯视地图示例。演示效果来自项目作者，实际适配仍需按项目说明测试。",
+          "links": [{"label": "查看 v1.0 发布页 →", "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0"}]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "Goodfire CTO 谈如何追踪模型的取巧倾向",
+      "intro": "<p>Latent Space 12 月 26 日采访 Goodfire 联合创始人兼 CTO Daniel Balsam，讨论训练过程中的可解释性和奖励投机。以下实验结果来自访谈及其附文，应按研究设置理解。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ftEec0Ein6E",
+      "items": [
+        {"title": "回放实验检验可疑激活", "summary": "访谈附文称，研究人员从探针标记的模型状态重新采样：在 Kimi K3 的该实验中，标记组有 28.6% 的续写尝试取巧，对照组为 1.1%。这是特定实验设置下的观察。"},
+        {"title": "保留更多训练信号", "summary": "Balsam 介绍将激活信号压缩超过 100 倍的研究方向，以便留存和分析更长训练过程；访谈未把这一能力描述为所有模型的现成调试器。"},
+        {"title": "解释仍需接受反例检验", "summary": "访谈讨论怎样用未见过的例子测试神经元解释，并指出仅看推理文本难以覆盖模型内部行为。", "links": [{"label": "观看完整访谈 →", "url": "https://www.youtube.com/watch?v=ftEec0Ein6E"}]}
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "少做一次性项目，把验收放进日常",
+      "footnote": "来自 follow-builders 中央 feed（12 月 26 日 06:26 UTC 更新）；以下为原帖作者的经验或演示。",
+      "items": [
+        {
+          "title": "Peter Yang｜先定义完成标准，再让代理执行",
+          "summary": "Peter Yang 分享其 Claude Code 课程的 35 条建议，并说最大的体会是明确“完成”的定义、核验实际结果。原帖附图把工作流分为设置、设计、迭代、验证和自动化五步；这是个人教学经验。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/petergyang/status/2136628100087882236"}],
+          "media": [{"src": "assets/2026-12-27/petergyang-2136628100087882236-0.jpg", "width": 800, "height": 1017, "alt": "Peter Yang 原帖列出的 35 条 Claude Code 使用建议"}]
+        },
+        {
+          "title": "Peter Yang｜持续打磨少数项目",
+          "summary": "Peter Yang 表示，新年希望持续改进少数项目，而非启动 50 多个寿命短的一次性项目。这是个人计划，也提醒代理使用者关注长期维护。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/petergyang/status/2136690975393407070"}]
+        },
+        {
+          "title": "Garry Tan｜让代理团队给自身工作流打分",
+          "summary": "YC 的 Garry Tan 分享一段提示词，要求其代理团队按速度和执行质量自评，并解释为何没达到满分。附图中的反馈认为合并数量不能等同于用户可见结果；评分是其团队内部判断。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/garrytan/status/2136540370943246390"}],
+          "media": [{"src": "assets/2026-12-27/garrytan-2136540370943246390-0.jpg", "width": 800, "height": 1144, "alt": "Garry Tan 原帖附图展示代理团队对交付流程的自评"}]
+        },
+        {
+          "title": "Zara Zhang｜展示 Pomelo 页面改版",
+          "summary": "Zara Zhang 分享用 Pomelo 快速改版网页的示例，并请读者评价页面是否更清爽。原帖展示一张蓝色产品页画面；这是单次设计演示，无法据此判断生成质量的稳定性。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/zarazhangrui/status/2136572171413786818"}],
+          "media": [{"src": "assets/2026-12-27/zarazhangrui-2136572171413786818-0.jpg", "width": 800, "height": 525, "alt": "Zara Zhang 原帖展示的蓝色产品页改版画面"}]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "设计、评估与编码代理界面上榜",
+      "footnote": "12 月 27 日 GitHub Trending 当日榜快照；星标和分叉数来自仓库 API，随时间变化。",
+      "items": [
+        {"title": "meta/astryx", "summary": "Meta 开源的可定制设计系统，项目介绍称其面向代理参与的界面开发。", "url": "https://github.com/meta/astryx", "owner": "meta", "repoName": "astryx", "stars": 37855, "forks": 2871, "language": "TypeScript", "avatar": "assets/2026-12-27/avatar-meta.jpg"},
+        {"title": "future-agi/future-agi", "summary": "用于评估、追踪和改进大模型及代理应用的开源平台，包含模拟、数据集、网关和护栏组件。", "url": "https://github.com/future-agi/future-agi", "owner": "future-agi", "repoName": "future-agi", "stars": 6514, "forks": 802, "language": "Python", "avatar": "assets/2026-12-27/avatar-future-agi.jpg"},
+        {"title": "agegr/pi-web", "summary": "pi 编码代理的网页界面；具体部署和功能范围以仓库文档为准。", "url": "https://github.com/agegr/pi-web", "owner": "agegr", "repoName": "pi-web", "stars": 9324, "forks": 1418, "language": "TypeScript", "avatar": "assets/2026-12-27/avatar-agegr.jpg"}
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "把“做出来”与“可交付”分开验收",
+      "intro": "<h2>先看真实作品，再看重复使用的成本</h2><p class=\"text-body\">Google 的合作案例和 Agent Sprite Forge 的示例都把 AI 创作带到可观看、可操作的作品层面。Peter Yang 对完成标准的强调、Garry Tan 对交付结果的复盘，则提醒团队逐项检查可用性、修改路径和维护成本。编辑建议：为一个创作工作流同时记录生成时间、人工修改次数、实际用户反馈及下一次复用是否更容易。</p><div style=\"margin-top:10px;\"><a href=\"https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/\" target=\"_blank\" class=\"vitem-link\">查看创作者案例 →</a> <a href=\"https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0\" target=\"_blank\" class=\"vitem-link\">查看项目示例 →</a></div>",
+      "items": [{"title": "今天可做", "summary": "选一个已经生成的作品，让真实使用者完成一次操作，并记录还需要哪些人工修正。"}]
+    }
+  ],
+  "sources": [
+    {"title": "Google｜日本创作者合作回顾", "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"},
+    {"title": "Agent Sprite Forge｜v1.0 发布", "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0"},
+    {"title": "Latent Space｜Goodfire CTO 访谈与文字稿", "url": "https://latent.space/p/goodfire-2/"},
+    {"title": "Latent Space｜Goodfire CTO 视频", "url": "https://www.youtube.com/watch?v=ftEec0Ein6E"},
+    {"title": "GitHub Trending 当日榜", "url": "https://github.com/trending?since=daily"},
+    {"title": "Peter Yang｜35 条编码代理建议", "url": "https://x.com/petergyang/status/2136628100087882236"},
+    {"title": "Peter Yang｜长期项目迭代", "url": "https://x.com/petergyang/status/2136690975393407070"},
+    {"title": "Garry Tan｜代理团队自评", "url": "https://x.com/garrytan/status/2136540370943246390"},
+    {"title": "Zara Zhang｜Pomelo 页面改版", "url": "https://x.com/zarazhangrui/status/2136572171413786818"},
+    {"title": "meta/astryx", "url": "https://github.com/meta/astryx"},
+    {"title": "future-agi/future-agi", "url": "https://github.com/future-agi/future-agi"},
+    {"title": "agegr/pi-web", "url": "https://github.com/agegr/pi-web"}
+  ]
+}

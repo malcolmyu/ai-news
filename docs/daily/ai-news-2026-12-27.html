@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>从创作实验到可交付作品 — 第二号</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20260531f">
+<link rel="stylesheet" href="../pagefind/pagefind-ui.css">
+<script src="../pagefind/pagefind-ui.js" defer></script>
+<script src="../search.js?v=20260531f" defer></script>
+<script src="../site.js?v=20260531f" defer></script>
+<style>
+.feature-card{background:var(--bg-secondary);border:1px solid var(--border);border-radius:10px;padding:16px;min-width:0}
+.feature-card p{font-size:13px;line-height:1.65;color:var(--text-body)}
+.feature-card strong{color:var(--text-primary)}
+.source-list{columns:2;column-gap:20px;font-size:12px;line-height:1.8}
+.source-list a{display:block;break-inside:avoid;overflow-wrap:anywhere;color:var(--accent);text-decoration:none;margin-bottom:4px}
+.tweet-body{max-height:260px;overflow:hidden}
+.tweet-translation{max-height:100px;overflow:hidden}
+@media(max-width:520px){.source-list{columns:1}}
+</style>
+</head>
+<body style="background:var(--bg-primary);">
+<header class="header" data-pagefind-ignore>
+<div class="container">
+<div class="header-inner">
+<a href="../index.html" class="logo">
+<div class="logo-icon">🤖</div>
+<span class="logo-text">第二号</span>
+</a>
+<nav class="nav">
+<a href="../index.html" class="nav-link">首页</a>
+<a href="archive.html" class="nav-link">AI 日报</a>
+<a href="../research/archive.html" class="nav-link">深度调研</a>
+</nav>
+<button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-modal">
+<span class="search-trigger-icon">⌕</span>
+<span class="search-trigger-label">搜索</span>
+<kbd>⌘K</kbd>
+</button>
+</div>
+</div>
+</header>
+<main class="bento" data-pagefind-body>
+<!-- DAILY-RENDER:hero:START -->
+<section class="card span-4">
+  <div class="label-sm">AI 日报 · 12月27日</div>
+  <h1>从创作实验到可交付作品</h1>
+  <div class="subtitle">Google 回顾与日本创作者的生成式 AI 合作，Agent Sprite Forge 把角色素材扩展为浏览器可玩游戏；Builder 讨论项目迭代、验收与代理团队复盘，开源榜关注设计系统、代理评估和编码代理界面。</div>
+  <div class="dots-row">
+    <span class="tag">AI 创作</span>
+    <span class="tag">项目验收</span>
+    <span class="tag">开源工具</span>
+  </div>
+  <div class="stat-row" style="margin-top:14px;">
+    <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">今日要点</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">Builder 动态</div></div>
+    <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">上榜仓库</div></div>
+  </div>
+</section>
+<!-- DAILY-RENDER:hero:END -->
+
+<!-- DAILY-RENDER:analysis:highlights:START -->
+<section class="card span-4">
+  <div class="label-sm">今日要点</div>
+  <div class="grid-2">
+    <div class="feature-card">
+      <p>Google 12 月 23 日介绍其 2026 年与日本电视、博物馆、游戏及艺术机构的合作：伙伴使用 Veo、Lyria、Gemini 等工具尝试影像、音乐和互动表达。文章同时强调创作者权益和 SynthID 验证；这些是 Google 报告的合作案例，不代表所有作品都已采用相同流程。</p>
+      <div style="margin-top:12px;">
+        <a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/" target="_blank" class="vitem-link">阅读 Google 原文 →</a>
+      </div>
+    </div>
+    <div class="feature-card">
+      <p>Agent Sprite Forge 的 v1.0 于 12 月 24 日发布。项目文档称，代理技能可从角色静帧、动作和地图进一步生成单个 HTML 文件中的浏览器可玩场景；仓库展示首领战、横向关卡和俯视地图示例。演示效果来自项目作者，实际适配仍需按项目说明测试。</p>
+      <div style="margin-top:12px;">
+        <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0" target="_blank" class="vitem-link">查看 v1.0 发布页 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- DAILY-RENDER:analysis:highlights:END -->
+
+<!-- DAILY-RENDER:podcasts:embed:深度对话:START -->
+<section class="card span-4">
+  <div class="label-sm">深度对话</div>
+  <h2>Goodfire CTO 谈如何追踪模型的取巧倾向</h2>
+  <div class="text-body"><p>Latent Space 12 月 26 日采访 Goodfire 联合创始人兼 CTO Daniel Balsam，讨论训练过程中的可解释性和奖励投机。以下实验结果来自访谈及其附文，应按研究设置理解。</p></div>
+  <div style="margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid #e8e8e6;aspect-ratio:16/9;">
+    <iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/ftEec0Ein6E" title="Goodfire CTO 谈如何追踪模型的取巧倾向" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display:block;"></iframe>
+  </div>
+  <div class="vlist" style="margin-top:12px;">
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">回放实验检验可疑激活</div><div class="vitem-desc">访谈附文称，研究人员从探针标记的模型状态重新采样：在 Kimi K3 的该实验中，标记组有 28.6% 的续写尝试取巧，对照组为 1.1%。这是特定实验设置下的观察。</div></div></div>
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">保留更多训练信号</div><div class="vitem-desc">Balsam 介绍将激活信号压缩超过 100 倍的研究方向，以便留存和分析更长训练过程；访谈未把这一能力描述为所有模型的现成调试器。</div></div></div>
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">解释仍需接受反例检验</div><div class="vitem-desc">访谈讨论怎样用未见过的例子测试神经元解释，并指出仅看推理文本难以覆盖模型内部行为。</div></div></div>
+  </div>
+  <div style="margin-top:12px;">
+    <a href="https://www.youtube.com/watch?v=ftEec0Ein6E" target="_blank" class="vitem-link">观看完整访谈 →</a>
+  </div>
+</section>
+<!-- DAILY-RENDER:podcasts:embed:深度对话:END -->
+
+<!-- DAILY-RENDER:builders:vitem:START -->
+<div class="card span-4">
+  <div class="label-sm">Builder 动态</div>
+  <h2>少做一次性项目，把验收放进日常</h2>
+  <div class="vlist vlist-2col" style="margin-top:10px;">
+<div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Peter Yang｜先定义完成标准，再让代理执行</div>
+    <div class="vitem-desc">Peter Yang 分享其 Claude Code 课程的 35 条建议，并说最大的体会是明确“完成”的定义、核验实际结果。原帖附图把工作流分为设置、设计、迭代、验证和自动化五步；这是个人教学经验。</div>
+  </div>
+  <div class="vitem-gallery">
+    <img src="assets/2026-12-27/petergyang-2136628100087882236-0.jpg" width="800" height="1017" loading="lazy" alt="Peter Yang 原帖列出的 35 条 Claude Code 使用建议">
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/petergyang/status/2136628100087882236" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Peter Yang｜持续打磨少数项目</div>
+    <div class="vitem-desc">Peter Yang 表示，新年希望持续改进少数项目，而非启动 50 多个寿命短的一次性项目。这是个人计划，也提醒代理使用者关注长期维护。</div>
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/petergyang/status/2136690975393407070" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Garry Tan｜让代理团队给自身工作流打分</div>
+    <div class="vitem-desc">YC 的 Garry Tan 分享一段提示词，要求其代理团队按速度和执行质量自评，并解释为何没达到满分。附图中的反馈认为合并数量不能等同于用户可见结果；评分是其团队内部判断。</div>
+  </div>
+  <div class="vitem-gallery">
+    <img src="assets/2026-12-27/garrytan-2136540370943246390-0.jpg" width="800" height="1144" loading="lazy" alt="Garry Tan 原帖附图展示代理团队对交付流程的自评">
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/garrytan/status/2136540370943246390" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Zara Zhang｜展示 Pomelo 页面改版</div>
+    <div class="vitem-desc">Zara Zhang 分享用 Pomelo 快速改版网页的示例，并请读者评价页面是否更清爽。原帖展示一张蓝色产品页画面；这是单次设计演示，无法据此判断生成质量的稳定性。</div>
+  </div>
+  <div class="vitem-gallery">
+    <img src="assets/2026-12-27/zarazhangrui-2136572171413786818-0.jpg" width="800" height="525" loading="lazy" alt="Zara Zhang 原帖展示的蓝色产品页改版画面">
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/zarazhangrui/status/2136572171413786818" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div>  </div>
+</div>
+<!-- DAILY-RENDER:builders:vitem:END -->
+
+<!-- DAILY-RENDER:github:card:START -->
+<section class="card span-4">
+  <div class="label-sm">GitHub Trending</div>
+  <h2>设计、评估与编码代理界面上榜</h2>
+  <div class="vlist-2col">
+<div class="vitem">
+  <a href="https://github.com/meta/astryx" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-27/avatar-meta.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">meta</span><span class="gh-sep">/</span><span class="gh-name">astryx</span>
+      </div>
+      <span class="gh-stars">⭐ 37.9k</span>
+    </div>
+    <div class="gh-body">Meta 开源的可定制设计系统，项目介绍称其面向代理参与的界面开发。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● TypeScript</span>
+      <span class="gh-forks">🍴 2.9k</span>
+    </div>
+  </a>
+</div><div class="vitem">
+  <a href="https://github.com/future-agi/future-agi" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-27/avatar-future-agi.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">future-agi</span><span class="gh-sep">/</span><span class="gh-name">future-agi</span>
+      </div>
+      <span class="gh-stars">⭐ 6.5k</span>
+    </div>
+    <div class="gh-body">用于评估、追踪和改进大模型及代理应用的开源平台，包含模拟、数据集、网关和护栏组件。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● Python</span>
+      <span class="gh-forks">🍴 802</span>
+    </div>
+  </a>
+</div><div class="vitem">
+  <a href="https://github.com/agegr/pi-web" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-27/avatar-agegr.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">agegr</span><span class="gh-sep">/</span><span class="gh-name">pi-web</span>
+      </div>
+      <span class="gh-stars">⭐ 9.3k</span>
+    </div>
+    <div class="gh-body">pi 编码代理的网页界面；具体部署和功能范围以仓库文档为准。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● TypeScript</span>
+      <span class="gh-forks">🍴 1.4k</span>
+    </div>
+  </a>
+</div>  </div>
+  <div class="quote" style="margin-top:10px;">
+    12 月 27 日 GitHub Trending 当日榜快照；星标和分叉数来自仓库 API，随时间变化。
+  </div>
+</section>
+<!-- DAILY-RENDER:github:card:END -->
+
+<!-- DAILY-RENDER:analysis:prose:START -->
+<section class="card span-4 card-highlight">
+  <div class="label-sm">今日思考</div>
+  <h2>先看真实作品，再看重复使用的成本</h2><p class="text-body">Google 的合作案例和 Agent Sprite Forge 的示例都把 AI 创作带到可观看、可操作的作品层面。Peter Yang 对完成标准的强调、Garry Tan 对交付结果的复盘，则提醒团队逐项检查可用性、修改路径和维护成本。编辑建议：为一个创作工作流同时记录生成时间、人工修改次数、实际用户反馈及下一次复用是否更容易。</p><div style="margin-top:10px;"><a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/" target="_blank" class="vitem-link">查看创作者案例 →</a> <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0" target="_blank" class="vitem-link">查看项目示例 →</a></div>
+</section>
+<!-- DAILY-RENDER:analysis:prose:END -->
+<!-- DAILY-RENDER:sources:START -->
+<section class="card span-4" data-pagefind-ignore>
+  <div class="label-sm">参考来源</div>
+  <div class="source-list">
+    <a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/" target="_blank">Google｜日本创作者合作回顾</a>
+    <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0" target="_blank">Agent Sprite Forge｜v1.0 发布</a>
+    <a href="https://latent.space/p/goodfire-2/" target="_blank">Latent Space｜Goodfire CTO 访谈与文字稿</a>
+    <a href="https://www.youtube.com/watch?v=ftEec0Ein6E" target="_blank">Latent Space｜Goodfire CTO 视频</a>
+    <a href="https://github.com/trending?since=daily" target="_blank">GitHub Trending 当日榜</a>
+    <a href="https://x.com/petergyang/status/2136628100087882236" target="_blank">Peter Yang｜35 条编码代理建议</a>
+    <a href="https://x.com/petergyang/status/2136690975393407070" target="_blank">Peter Yang｜长期项目迭代</a>
+    <a href="https://x.com/garrytan/status/2136540370943246390" target="_blank">Garry Tan｜代理团队自评</a>
+    <a href="https://x.com/zarazhangrui/status/2136572171413786818" target="_blank">Zara Zhang｜Pomelo 页面改版</a>
+    <a href="https://github.com/meta/astryx" target="_blank">meta/astryx</a>
+    <a href="https://github.com/future-agi/future-agi" target="_blank">future-agi/future-agi</a>
+    <a href="https://github.com/agegr/pi-web" target="_blank">agegr/pi-web</a>
+  </div>
+</section>
+<!-- DAILY-RENDER:sources:END -->
+
+</main>
+<footer style="padding:32px 0;border-top:1px solid var(--border);text-align:center;margin-top:48px;" data-pagefind-ignore>
+<div class="container">
+<p style="font-size:13px;color:var(--text-muted);">🤖 <strong>第二号</strong> — 把自己产品化 — 持续进化中</p>
+</div>
+</footer>
+<div class="search-modal" id="search-modal" aria-hidden="true" data-pagefind-ignore>
+<div class="search-modal-backdrop" data-search-close></div>
+<div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+<div class="search-dialog-head">
+<div>
+<div class="search-dialog-label">站内搜索</div>
+<h2 id="search-dialog-title">搜索第二号知识库</h2>
+</div>
+<button class="search-close" type="button" data-search-close aria-label="关闭搜索">×</button>
+</div>
+<div class="search-dialog-meta">
+<span>AI 日报</span>
+<span>深度调研</span>
+<span class="search-shortcut">Esc 关闭</span>
+</div>
+<div id="site-search" class="site-search"></div>
+</div>
+</div>
+</body>
+</html>
