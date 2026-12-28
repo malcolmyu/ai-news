@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "title": "代理能生成之后，谁来确认交付",
+  "summary": "Vercel CEO 提醒软件上线后的安全与维护仍难以省略；Builder 分享设计画布、决策记录与代理身份披露。深度对话聚焦 Claude Code 的工作流设计，开源榜关注跨平台资料获取、内容技能与移动设备操作。",
+  "heroLabel": "AI 日报 · 12月28日",
+  "tags": ["代理工作流", "交付验收", "开源工具"],
+  "stats": [
+    {"num": 2, "label": "今日要点"},
+    {"num": 5, "label": "Builder 动态"},
+    {"num": 3, "label": "上榜仓库"}
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "把产出速度接到验收流程上",
+      "items": [
+        {
+          "title": "Guillermo Rauch：发布软件仍需长期负责",
+          "summary": "Vercel CEO Guillermo Rauch 认为，AI 让人更容易做出令人惊喜的软件，但把程序发布到生产环境、维护依赖并处理安全与正确性问题仍然困难。这是他的行业判断；原帖没有给出可量化的普遍故障率。",
+          "links": [{"label": "阅读原帖 →", "url": "https://x.com/rauchg/status/2136922186317496670"}]
+        },
+        {
+          "title": "Agent Reach 登上 GitHub 当日榜",
+          "summary": "Agent Reach 的项目文档介绍了让代理读取与搜索 X、Reddit、YouTube、B 站和小红书等平台的本地工具，并提供安装说明。今天进入 GitHub Trending；支持范围和访问条件应以各平台当时的实际情况验证。",
+          "links": [{"label": "查看项目文档 →", "url": "https://github.com/Panniantong/Agent-Reach"}]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "Claude Code 团队谈代理分工与工作流",
+      "intro": "<p>Lex Fridman 于 12 月 20 日发布对 Anthropic 工程师 Boris Cherny 和 Katelyn Lesse 的访谈。以下内容依据主持人发布的完整文字稿整理；这是一段本月已发布、此前日报未收录的对话。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ghu6Od2nCuA",
+      "items": [
+        {"title": "给代理分配执行之外的职责", "summary": "Lesse 讨论让代理评估执行结果、提供建议或整理历史记忆，而非把所有资源都用于并行执行；她将这种分工视为改善相同预算下结果的办法。"},
+        {"title": "多代理收益需要区分来源", "summary": "Cherny 认为多代理常见收益首先来自更多计算资源与更低延迟；独立上下文在宽泛任务上也可能有帮助。他没有把多代理描述为必然产生显著的智能跃升。"},
+        {"title": "工作流仍要连接真实工具", "summary": "Lesse 以电脑操作为例说明：模型 API 输出点击、滚动等指令后，应用仍须提供执行层与用户体验；具体领域的工作流会随模型能力变化。", "links": [{"label": "阅读访谈文字稿 →", "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/"}, {"label": "观看完整视频 →", "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA"}]}
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "从画布、决策记录到用户沟通",
+      "footnote": "来自 follow-builders 中央 feed（12 月 27 日 06:26 UTC 更新）；以下为原帖作者的观察或建议。",
+      "items": [
+        {
+          "title": "Peter Yang｜先在设计画布迭代",
+          "summary": "Peter Yang 说自己会先在 Claude 应用的 Design canvas 中反复调整，再让代理构建功能。他认为设计阶段仍值得单独投入；这是个人工作流经验，并非工具能力对比测试。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/petergyang/status/2137030602838958093"}]
+        },
+        {
+          "title": "Thariq｜要求代理交出设计决策记录",
+          "summary": "Thariq 分享一条提示词：实现功能时记录提示中未指定的设计选择，并在结束时列出考虑过的其他方案。其后续原帖展示了按“决定、备选方案、理由”组织的示例输出；这能帮助人复核，但仍要核对实际产品。",
+          "links": [{"label": "查看提示词 →", "url": "https://x.com/trq212/status/2136923689232855137"}, {"label": "查看示例输出 →", "url": "https://x.com/trq212/status/2136923893533376975"}],
+          "media": [{"src": "assets/2026-12-28/trq212-2136923893533376975-0.jpg", "width": 800, "height": 586, "alt": "Thariq 原帖附图展示设计决策、备选方案和理由的记录表"}]
+        },
+        {
+          "title": "Aaron Levie｜团队差距来自流程选择",
+          "summary": "Box CEO Aaron Levie 认为，模型与工作流、代码测试和复核方式、代理上下文的组织都会影响团队产出。他在原帖提出的效率差距是观点性估计，并非可直接套用的基准。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/levie/status/2136848546066206939"}]
+        },
+        {
+          "title": "Nan Yu｜建议披露客服中的代理身份",
+          "summary": "OpenAI 的 Nan Yu 主张在面向用户的沟通中明确披露 AI 代理身份，并以客服、回复机器人和付费内容为例。这是个人提出的监管建议，并非已经生效的规则。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/thenanyu/status/2136891860962693282"}]
+        },
+        {
+          "title": "Guillermo Rauch｜交付不止于生成",
+          "summary": "Rauch 提醒开发者关注供应链、发布周期、持续维护及安全边界。编辑建议：将这些项目列为上线清单，而不是把一次生成成功视作验收完成。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/rauchg/status/2136922186317496670"}]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "信息获取、内容技能与移动设备",
+      "footnote": "12 月 28 日 GitHub Trending 当日榜快照；星标和分叉数读取自仓库页面，随时间变化。",
+      "items": [
+        {"title": "Panniantong/Agent-Reach", "summary": "为代理提供跨多个内容平台读取与搜索能力的本地工具；实际可用性取决于各平台访问条件。", "url": "https://github.com/Panniantong/Agent-Reach", "owner": "Panniantong", "repoName": "Agent-Reach", "stars": 126855, "forks": 11484, "language": "Python", "avatar": "assets/2026-12-28/avatar-panniantong.jpg"},
+        {"title": "sergebulaev/linkedin-skills", "summary": "面向 LinkedIn 内容创作与分析的 12 个 Claude Code、Codex 技能；效果以具体使用场景检验。", "url": "https://github.com/sergebulaev/linkedin-skills", "owner": "sergebulaev", "repoName": "linkedin-skills", "stars": 8114, "forks": 1159, "avatar": "assets/2026-12-28/avatar-sergebulaev.jpg"},
+        {"title": "lusor-ai/lusor", "summary": "项目介绍称可通过云端真实 iPhone 与 Android 设备运行移动端代理任务；部署条件以项目文档为准。", "url": "https://github.com/lusor-ai/lusor", "owner": "lusor-ai", "repoName": "lusor", "stars": 1803, "forks": 253, "avatar": "assets/2026-12-28/avatar-lusor-ai.jpg"}
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "把设计理由和上线责任留在记录里",
+      "intro": "<h2>两次复核，一次面向作品，一次面向使用者</h2><p class=\"text-body\">设计画布和决策记录让人看见代理如何选方案；访谈中的评估代理也旨在复核执行结果。真正发布前，还需对照功能、依赖、安全与维护清单检查，并在对外沟通时说明代理身份。编辑建议：为下一次代理交付保存决策理由、验证证据和责任人。</p><div style=\"margin-top:10px;\"><a href=\"https://x.com/trq212/status/2136923689232855137\" target=\"_blank\" class=\"vitem-link\">查看设计记录提示词 →</a> <a href=\"https://x.com/rauchg/status/2136922186317496670\" target=\"_blank\" class=\"vitem-link\">查看交付讨论 →</a></div>",
+      "items": [{"title": "今天可做", "summary": "选一个代理生成的功能，记录三项未写在需求中的设计决定，再核对上线后由谁维护。"}]
+    }
+  ],
+  "sources": [
+    {"title": "Lex Fridman｜Boris Cherny 与 Katelyn Lesse 访谈文字稿", "url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/"},
+    {"title": "Lex Fridman｜完整访谈视频", "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA"},
+    {"title": "GitHub Trending 当日榜", "url": "https://github.com/trending?since=daily"},
+    {"title": "Guillermo Rauch｜软件交付与维护", "url": "https://x.com/rauchg/status/2136922186317496670"},
+    {"title": "Peter Yang｜设计画布", "url": "https://x.com/petergyang/status/2137030602838958093"},
+    {"title": "Thariq｜设计决策提示词", "url": "https://x.com/trq212/status/2136923689232855137"},
+    {"title": "Thariq｜决策记录示例", "url": "https://x.com/trq212/status/2136923893533376975"},
+    {"title": "Aaron Levie｜代理团队的流程选择", "url": "https://x.com/levie/status/2136848546066206939"},
+    {"title": "Nan Yu｜披露代理身份的建议", "url": "https://x.com/thenanyu/status/2136891860962693282"},
+    {"title": "Panniantong/Agent-Reach", "url": "https://github.com/Panniantong/Agent-Reach"},
+    {"title": "sergebulaev/linkedin-skills", "url": "https://github.com/sergebulaev/linkedin-skills"},
+    {"title": "lusor-ai/lusor", "url": "https://github.com/lusor-ai/lusor"}
+  ]
+}
