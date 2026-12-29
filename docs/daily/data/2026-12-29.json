@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "title": "代理架构常变，真实反馈仍是硬约束",
+  "summary": "Box CEO 讨论模型进步如何淘汰代理脚手架；Sergey Levine 在长访谈中解释机器人为何需要真实世界的行动反馈。Builder 动态还涉及 Claude Projects 的使用边界与 Hacker News 的基础设施，开源榜聚焦微信客户端、GPU 仿真和文档解析。",
+  "heroLabel": "AI 日报 · 12月29日",
+  "tags": ["代理架构", "机器人学习", "开源工具"],
+  "stats": [
+    {"num": 2, "label": "今日要点"},
+    {"num": 4, "label": "Builder 动态"},
+    {"num": 3, "label": "上榜仓库"}
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "能力变化，迫使架构与验证方式重估",
+      "items": [
+        {
+          "title": "Aaron Levie：代理脚手架的有效期正在缩短",
+          "summary": "Box CEO Aaron Levie 认为，模型能力进步会迅速淘汰为旧模型补短板的代理框架。他建议团队保留灵活架构，及时移除已经多余的限制。这是他的工程判断；文中提及的 3—6 个月是经验估计，并非通用更新周期。",
+          "links": [{"label": "阅读原帖 →", "url": "https://x.com/levie/status/2137398295471509893"}]
+        },
+        {
+          "title": "Sergey Levine：机器人需要行动后的真实结果",
+          "summary": "在 Dwarkesh Patel 12 月 22 日发布的访谈中，机器人研究者 Sergey Levine 认为模拟有用，但机器人仍需通过真实世界的行动结果学习；部署中的机器人可能成为重要数据来源。这是研究判断与预测，不能视为已验证的行业结论。",
+          "links": [{"label": "阅读访谈原文 →", "url": "https://www.dwarkesh.com/p/sergey-levine-2"}]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "Sergey Levine 谈机器人学习的真实世界约束",
+      "intro": "<p>Dwarkesh Patel 与 UC Berkeley 教授、Physical Intelligence 联合创始人 Sergey Levine 的长访谈发表于 12 月 22 日；今天选取此前未收录的完整对话。以下为主持人原文中的观点梳理。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ZEheHVY89Iw",
+      "items": [
+        {"title": "模拟可加速试验，结果仍须回到现实", "summary": "Levine 认为模拟能辅助训练与算法试验，但机器人要学会处理现实任务，还需观察自身动作在物理世界造成的结果。"},
+        {"title": "部署过程也是数据来源", "summary": "主持人指出机器人缺少可直接抓取的互联网规模动作数据；Levine 预期实际部署产生的经验会帮助后续模型改进。"},
+        {"title": "先看高价值任务的落地", "summary": "访谈讨论早期机器人可能先服务经济价值较高的工作场景，而家庭通用机器人仍有较长路径。这是对应用顺序的推测。", "links": [{"label": "阅读访谈原文 →", "url": "https://www.dwarkesh.com/p/sergey-levine-2"}, {"label": "观看完整视频 →", "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"}]}
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "从代理脚手架到工具的适用边界",
+      "footnote": "来自 follow-builders 中央 feed（12 月 28 日 06:37 UTC 更新）；原帖已逐条核对，以下观点归属于发帖者。",
+      "items": [
+        {
+          "title": "Aaron Levie｜及时移除旧脚手架",
+          "summary": "Levie 认为，模型进步后，以前为约束代理行为而建的复杂脚手架可能妨碍新能力发挥；团队应定期审视并删除不再必要的层。他同时强调要安全地扩大代理可做的事。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/levie/status/2137398295471509893"}]
+        },
+        {
+          "title": "Peter Yang｜区分并行编码和深度知识工作",
+          "summary": "Peter Yang 觉得 Claude Projects 适合同时推进应用或游戏的多个功能，但在需要深挖单一主题的知识工作中，他个人不太喜欢这种方式。这是使用偏好，不是产品能力的比较测试。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/petergyang/status/2137393998381953215"}]
+        },
+        {
+          "title": "swyx｜转述 Hacker News 的单机架构讨论",
+          "summary": "swyx 分享 Hacker News 关于站点硬件的讨论。原帖参与者称架构约十年未有大的变化，日请求命中量约 7000 万次，并明确表示不清楚真人与代理各占多少；这不是独立审计的流量数据。",
+          "links": [{"label": "查看原帖 →", "url": "https://x.com/swyx/status/2137315027711643712"}, {"label": "查看 Hacker News 讨论 →", "url": "https://news.ycombinator.com/item?id=50910683"}],
+          "media": [{"src": "assets/2026-12-29/swyx-2137315027711643712-0.jpg", "width": 800, "height": 305, "alt": "Hacker News 讨论截图，其中提到约 7000 万次每日 hit"}]
+        },
+        {
+          "title": "Zara Zhang｜展示 Muse 仪表盘",
+          "summary": "Zara Zhang 发布一条日语讲解视频，展示她用 Muse 做的仪表盘。原帖未给出性能、用户规模或开源信息，这里仅记录作品展示。",
+          "links": [{"label": "查看原帖与视频 →", "url": "https://x.com/zarazhangrui/status/2137347308090184089"}]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "消息入口、物理仿真与文档输入",
+      "footnote": "12 月 29 日 GitHub Trending 当日榜快照；星标和分叉数来自仓库 API，会随时间变化。",
+      "items": [
+        {"title": "thisnick/agent-wechat", "summary": "项目自述提供微信桌面客户端、命令行和 HTTP API，并面向代理自动化场景；功能范围与使用条件以仓库文档为准。", "url": "https://github.com/thisnick/agent-wechat", "owner": "thisnick", "repoName": "agent-wechat", "stars": 3692, "forks": 1628, "language": "Rust", "avatar": "assets/2026-12-29/avatar-thisnick.jpg"},
+        {"title": "NVIDIA/warp", "summary": "NVIDIA 的 Python 框架，用于 GPU 加速的仿真、机器人及机器学习计算；今天进入 Trending，并非今日新发布。", "url": "https://github.com/NVIDIA/warp", "owner": "NVIDIA", "repoName": "warp", "stars": 8727, "forks": 871, "language": "Python", "avatar": "assets/2026-12-29/avatar-nvidia.jpg"},
+        {"title": "opendatalab/MinerU", "summary": "项目自述可把 PDF 与 Office 文档转换为适合代理处理的 Markdown 或 JSON；复杂文档的实际提取质量需按样本验证。", "url": "https://github.com/opendatalab/MinerU", "owner": "opendatalab", "repoName": "MinerU", "stars": 88394, "forks": 7166, "language": "Python", "avatar": "assets/2026-12-29/avatar-opendatalab.jpg"}
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "让架构更新与现实反馈同频",
+      "intro": "<h2>给代理设检查点，也给检查点设有效期</h2><p class=\"text-body\">Levie 的建议提醒团队复查为旧模型补短板的代理框架；Levine 的访谈则强调，脱离真实动作结果的模拟难以替代现实反馈。编辑建议：保留可替换的工具层，记录每次架构调整的验证证据，并在部署后持续观察实际任务结果。</p><div style=\"margin-top:10px;\"><a href=\"https://x.com/levie/status/2137398295471509893\" target=\"_blank\" class=\"vitem-link\">查看代理架构讨论 →</a> <a href=\"https://www.dwarkesh.com/p/sergey-levine-2\" target=\"_blank\" class=\"vitem-link\">阅读机器人访谈 →</a></div>",
+      "items": [{"title": "今天可做", "summary": "选一条代理工作流，标出为旧模型增加的限制，再用一项真实任务检查它现在是否仍有必要。"}]
+    }
+  ],
+  "sources": [
+    {"title": "Dwarkesh Patel｜Sergey Levine 访谈原文", "url": "https://www.dwarkesh.com/p/sergey-levine-2"},
+    {"title": "Dwarkesh Patel｜完整视频", "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"},
+    {"title": "GitHub Trending 当日榜", "url": "https://github.com/trending?since=daily"},
+    {"title": "Aaron Levie｜代理脚手架", "url": "https://x.com/levie/status/2137398295471509893"},
+    {"title": "Peter Yang｜Claude Projects 使用体验", "url": "https://x.com/petergyang/status/2137393998381953215"},
+    {"title": "swyx｜Hacker News 架构讨论", "url": "https://x.com/swyx/status/2137315027711643712"},
+    {"title": "Hacker News｜单机架构原始讨论", "url": "https://news.ycombinator.com/item?id=50910683"},
+    {"title": "Zara Zhang｜Muse 仪表盘", "url": "https://x.com/zarazhangrui/status/2137347308090184089"},
+    {"title": "thisnick/agent-wechat", "url": "https://github.com/thisnick/agent-wechat"},
+    {"title": "NVIDIA/warp", "url": "https://github.com/NVIDIA/warp"},
+    {"title": "opendatalab/MinerU", "url": "https://github.com/opendatalab/MinerU"}
+  ]
+}

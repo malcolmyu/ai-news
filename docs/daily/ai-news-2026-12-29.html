@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>代理架构常变，真实反馈仍是硬约束 — 第二号</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20260531f">
+<link rel="stylesheet" href="../pagefind/pagefind-ui.css">
+<script src="../pagefind/pagefind-ui.js" defer></script>
+<script src="../search.js?v=20260531f" defer></script>
+<script src="../site.js?v=20260531f" defer></script>
+<style>
+.feature-card{background:var(--bg-secondary);border:1px solid var(--border);border-radius:10px;padding:16px;min-width:0}
+.feature-card p{font-size:13px;line-height:1.65;color:var(--text-body)}
+.feature-card strong{color:var(--text-primary)}
+.source-list{columns:2;column-gap:20px;font-size:12px;line-height:1.8}
+.source-list a{display:block;break-inside:avoid;overflow-wrap:anywhere;color:var(--accent);text-decoration:none;margin-bottom:4px}
+.tweet-body{max-height:260px;overflow:hidden}
+.tweet-translation{max-height:100px;overflow:hidden}
+@media(max-width:520px){.source-list{columns:1}}
+</style>
+</head>
+<body style="background:var(--bg-primary);">
+<header class="header" data-pagefind-ignore>
+<div class="container">
+<div class="header-inner">
+<a href="../index.html" class="logo">
+<div class="logo-icon">🤖</div>
+<span class="logo-text">第二号</span>
+</a>
+<nav class="nav">
+<a href="../index.html" class="nav-link">首页</a>
+<a href="archive.html" class="nav-link">AI 日报</a>
+<a href="../research/archive.html" class="nav-link">深度调研</a>
+</nav>
+<button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-modal">
+<span class="search-trigger-icon">⌕</span>
+<span class="search-trigger-label">搜索</span>
+<kbd>⌘K</kbd>
+</button>
+</div>
+</div>
+</header>
+<main class="bento" data-pagefind-body>
+<!-- DAILY-RENDER:hero:START -->
+<section class="card span-4">
+  <div class="label-sm">AI 日报 · 12月29日</div>
+  <h1>代理架构常变，真实反馈仍是硬约束</h1>
+  <div class="subtitle">Box CEO 讨论模型进步如何淘汰代理脚手架；Sergey Levine 在长访谈中解释机器人为何需要真实世界的行动反馈。Builder 动态还涉及 Claude Projects 的使用边界与 Hacker News 的基础设施，开源榜聚焦微信客户端、GPU 仿真和文档解析。</div>
+  <div class="dots-row">
+    <span class="tag">代理架构</span>
+    <span class="tag">机器人学习</span>
+    <span class="tag">开源工具</span>
+  </div>
+  <div class="stat-row" style="margin-top:14px;">
+    <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">今日要点</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">Builder 动态</div></div>
+    <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">上榜仓库</div></div>
+  </div>
+</section>
+<!-- DAILY-RENDER:hero:END -->
+
+<!-- DAILY-RENDER:analysis:highlights:START -->
+<section class="card span-4">
+  <div class="label-sm">今日要点</div>
+  <div class="grid-2">
+    <div class="feature-card">
+      <p>Box CEO Aaron Levie 认为，模型能力进步会迅速淘汰为旧模型补短板的代理框架。他建议团队保留灵活架构，及时移除已经多余的限制。这是他的工程判断；文中提及的 3—6 个月是经验估计，并非通用更新周期。</p>
+      <div style="margin-top:12px;">
+        <a href="https://x.com/levie/status/2137398295471509893" target="_blank" class="vitem-link">阅读原帖 →</a>
+      </div>
+    </div>
+    <div class="feature-card">
+      <p>在 Dwarkesh Patel 12 月 22 日发布的访谈中，机器人研究者 Sergey Levine 认为模拟有用，但机器人仍需通过真实世界的行动结果学习；部署中的机器人可能成为重要数据来源。这是研究判断与预测，不能视为已验证的行业结论。</p>
+      <div style="margin-top:12px;">
+        <a href="https://www.dwarkesh.com/p/sergey-levine-2" target="_blank" class="vitem-link">阅读访谈原文 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- DAILY-RENDER:analysis:highlights:END -->
+
+<!-- DAILY-RENDER:podcasts:embed:深度对话:START -->
+<section class="card span-4">
+  <div class="label-sm">深度对话</div>
+  <h2>Sergey Levine 谈机器人学习的真实世界约束</h2>
+  <div class="text-body"><p>Dwarkesh Patel 与 UC Berkeley 教授、Physical Intelligence 联合创始人 Sergey Levine 的长访谈发表于 12 月 22 日；今天选取此前未收录的完整对话。以下为主持人原文中的观点梳理。</p></div>
+  <div style="margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid #e8e8e6;aspect-ratio:16/9;">
+    <iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/ZEheHVY89Iw" title="Sergey Levine 谈机器人学习的真实世界约束" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="display:block;"></iframe>
+  </div>
+  <div class="vlist" style="margin-top:12px;">
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">模拟可加速试验，结果仍须回到现实</div><div class="vitem-desc">Levine 认为模拟能辅助训练与算法试验，但机器人要学会处理现实任务，还需观察自身动作在物理世界造成的结果。</div></div></div>
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">部署过程也是数据来源</div><div class="vitem-desc">主持人指出机器人缺少可直接抓取的互联网规模动作数据；Levine 预期实际部署产生的经验会帮助后续模型改进。</div></div></div>
+    <div class="vitem"><div class="vitem-content"><div class="vitem-title">先看高价值任务的落地</div><div class="vitem-desc">访谈讨论早期机器人可能先服务经济价值较高的工作场景，而家庭通用机器人仍有较长路径。这是对应用顺序的推测。</div></div></div>
+  </div>
+  <div style="margin-top:12px;">
+    <a href="https://www.dwarkesh.com/p/sergey-levine-2" target="_blank" class="vitem-link">阅读访谈原文 →</a>
+    <a href="https://www.youtube.com/watch?v=ZEheHVY89Iw" target="_blank" class="vitem-link">观看完整视频 →</a>
+  </div>
+</section>
+<!-- DAILY-RENDER:podcasts:embed:深度对话:END -->
+
+<!-- DAILY-RENDER:builders:vitem:START -->
+<div class="card span-4">
+  <div class="label-sm">Builder 动态</div>
+  <h2>从代理脚手架到工具的适用边界</h2>
+  <div class="vlist vlist-2col" style="margin-top:10px;">
+<div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Aaron Levie｜及时移除旧脚手架</div>
+    <div class="vitem-desc">Levie 认为，模型进步后，以前为约束代理行为而建的复杂脚手架可能妨碍新能力发挥；团队应定期审视并删除不再必要的层。他同时强调要安全地扩大代理可做的事。</div>
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/levie/status/2137398295471509893" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Peter Yang｜区分并行编码和深度知识工作</div>
+    <div class="vitem-desc">Peter Yang 觉得 Claude Projects 适合同时推进应用或游戏的多个功能，但在需要深挖单一主题的知识工作中，他个人不太喜欢这种方式。这是使用偏好，不是产品能力的比较测试。</div>
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/petergyang/status/2137393998381953215" target="_blank" class="vitem-link">查看原帖 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">swyx｜转述 Hacker News 的单机架构讨论</div>
+    <div class="vitem-desc">swyx 分享 Hacker News 关于站点硬件的讨论。原帖参与者称架构约十年未有大的变化，日请求命中量约 7000 万次，并明确表示不清楚真人与代理各占多少；这不是独立审计的流量数据。</div>
+  </div>
+  <div class="vitem-gallery">
+    <img src="assets/2026-12-29/swyx-2137315027711643712-0.jpg" width="800" height="305" loading="lazy" alt="Hacker News 讨论截图，其中提到约 7000 万次每日 hit">
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/swyx/status/2137315027711643712" target="_blank" class="vitem-link">查看原帖 →</a>
+    <a href="https://news.ycombinator.com/item?id=50910683" target="_blank" class="vitem-link">查看 Hacker News 讨论 →</a>
+  </div>
+</div><div class="vitem">
+  <div class="vitem-body">
+    <div class="vitem-title">Zara Zhang｜展示 Muse 仪表盘</div>
+    <div class="vitem-desc">Zara Zhang 发布一条日语讲解视频，展示她用 Muse 做的仪表盘。原帖未给出性能、用户规模或开源信息，这里仅记录作品展示。</div>
+  </div>
+  <div class="vitem-actions">
+    <a href="https://x.com/zarazhangrui/status/2137347308090184089" target="_blank" class="vitem-link">查看原帖与视频 →</a>
+  </div>
+</div>  </div>
+</div>
+<!-- DAILY-RENDER:builders:vitem:END -->
+
+<!-- DAILY-RENDER:github:card:START -->
+<section class="card span-4">
+  <div class="label-sm">GitHub Trending</div>
+  <h2>消息入口、物理仿真与文档输入</h2>
+  <div class="vlist-2col">
+<div class="vitem">
+  <a href="https://github.com/thisnick/agent-wechat" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-29/avatar-thisnick.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">thisnick</span><span class="gh-sep">/</span><span class="gh-name">agent-wechat</span>
+      </div>
+      <span class="gh-stars">⭐ 3.7k</span>
+    </div>
+    <div class="gh-body">项目自述提供微信桌面客户端、命令行和 HTTP API，并面向代理自动化场景；功能范围与使用条件以仓库文档为准。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● Rust</span>
+      <span class="gh-forks">🍴 1.6k</span>
+    </div>
+  </a>
+</div><div class="vitem">
+  <a href="https://github.com/NVIDIA/warp" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-29/avatar-nvidia.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">NVIDIA</span><span class="gh-sep">/</span><span class="gh-name">warp</span>
+      </div>
+      <span class="gh-stars">⭐ 8.7k</span>
+    </div>
+    <div class="gh-body">NVIDIA 的 Python 框架，用于 GPU 加速的仿真、机器人及机器学习计算；今天进入 Trending，并非今日新发布。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● Python</span>
+      <span class="gh-forks">🍴 871</span>
+    </div>
+  </a>
+</div><div class="vitem">
+  <a href="https://github.com/opendatalab/MinerU" target="_blank" class="gh-card">
+    <div class="gh-header">
+      <img class="gh-avatar" src="assets/2026-12-29/avatar-opendatalab.jpg" alt="" loading="lazy">
+      <div class="gh-repo">
+        <span class="gh-owner">opendatalab</span><span class="gh-sep">/</span><span class="gh-name">MinerU</span>
+      </div>
+      <span class="gh-stars">⭐ 88.4k</span>
+    </div>
+    <div class="gh-body">项目自述可把 PDF 与 Office 文档转换为适合代理处理的 Markdown 或 JSON；复杂文档的实际提取质量需按样本验证。</div>
+    <div class="gh-meta">
+      <span class="gh-lang">● Python</span>
+      <span class="gh-forks">🍴 7.2k</span>
+    </div>
+  </a>
+</div>  </div>
+  <div class="quote" style="margin-top:10px;">
+    12 月 29 日 GitHub Trending 当日榜快照；星标和分叉数来自仓库 API，会随时间变化。
+  </div>
+</section>
+<!-- DAILY-RENDER:github:card:END -->
+
+<!-- DAILY-RENDER:analysis:prose:START -->
+<section class="card span-4 card-highlight">
+  <div class="label-sm">今日思考</div>
+  <h2>给代理设检查点，也给检查点设有效期</h2><p class="text-body">Levie 的建议提醒团队复查为旧模型补短板的代理框架；Levine 的访谈则强调，脱离真实动作结果的模拟难以替代现实反馈。编辑建议：保留可替换的工具层，记录每次架构调整的验证证据，并在部署后持续观察实际任务结果。</p><div style="margin-top:10px;"><a href="https://x.com/levie/status/2137398295471509893" target="_blank" class="vitem-link">查看代理架构讨论 →</a> <a href="https://www.dwarkesh.com/p/sergey-levine-2" target="_blank" class="vitem-link">阅读机器人访谈 →</a></div>
+</section>
+<!-- DAILY-RENDER:analysis:prose:END -->
+<!-- DAILY-RENDER:sources:START -->
+<section class="card span-4" data-pagefind-ignore>
+  <div class="label-sm">参考来源</div>
+  <div class="source-list">
+    <a href="https://www.dwarkesh.com/p/sergey-levine-2" target="_blank">Dwarkesh Patel｜Sergey Levine 访谈原文</a>
+    <a href="https://www.youtube.com/watch?v=ZEheHVY89Iw" target="_blank">Dwarkesh Patel｜完整视频</a>
+    <a href="https://github.com/trending?since=daily" target="_blank">GitHub Trending 当日榜</a>
+    <a href="https://x.com/levie/status/2137398295471509893" target="_blank">Aaron Levie｜代理脚手架</a>
+    <a href="https://x.com/petergyang/status/2137393998381953215" target="_blank">Peter Yang｜Claude Projects 使用体验</a>
+    <a href="https://x.com/swyx/status/2137315027711643712" target="_blank">swyx｜Hacker News 架构讨论</a>
+    <a href="https://news.ycombinator.com/item?id=50910683" target="_blank">Hacker News｜单机架构原始讨论</a>
+    <a href="https://x.com/zarazhangrui/status/2137347308090184089" target="_blank">Zara Zhang｜Muse 仪表盘</a>
+    <a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat</a>
+    <a href="https://github.com/NVIDIA/warp" target="_blank">NVIDIA/warp</a>
+    <a href="https://github.com/opendatalab/MinerU" target="_blank">opendatalab/MinerU</a>
+  </div>
+</section>
+<!-- DAILY-RENDER:sources:END -->
+
+</main>
+<footer style="padding:32px 0;border-top:1px solid var(--border);text-align:center;margin-top:48px;" data-pagefind-ignore>
+<div class="container">
+<p style="font-size:13px;color:var(--text-muted);">🤖 <strong>第二号</strong> — 把自己产品化 — 持续进化中</p>
+</div>
+</footer>
+<div class="search-modal" id="search-modal" aria-hidden="true" data-pagefind-ignore>
+<div class="search-modal-backdrop" data-search-close></div>
+<div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+<div class="search-dialog-head">
+<div>
+<div class="search-dialog-label">站内搜索</div>
+<h2 id="search-dialog-title">搜索第二号知识库</h2>
+</div>
+<button class="search-close" type="button" data-search-close aria-label="关闭搜索">×</button>
+</div>
+<div class="search-dialog-meta">
+<span>AI 日报</span>
+<span>深度调研</span>
+<span class="search-shortcut">Esc 关闭</span>
+</div>
+<div id="site-search" class="site-search"></div>
+</div>
+</div>
+</body>
+</html>
