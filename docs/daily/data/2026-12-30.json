@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "title": "模型测试环境遇袭，代理交付更需守住边界",
+  "summary": "Google 披露 Gemini 测试环境遭入侵，称未发现客户、用户或训练数据被访问；Box CEO Aaron Levie 认为代码生成提速后，产品判断与安全交付成为新瓶颈。Builder 动态还涉及开发者信任、iOS 应用预览和自动模型路由；开源榜关注创作引擎、检索基础设施与开放软件。",
+  "heroLabel": "AI 日报 · 12月30日",
+  "tags": [
+    "模型安全",
+    "代理交付",
+    "开发者工具"
+  ],
+  "stats": [
+    {
+      "num": 2,
+      "label": "今日要点"
+    },
+    {
+      "num": 5,
+      "label": "Builder 动态"
+    },
+    {
+      "num": 3,
+      "label": "上榜仓库"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "从模型资产到软件交付，边界都需要重新检查",
+      "items": [
+        {
+          "title": "Google：独立测试环境中的两款模型代码遭窃",
+          "summary": "Google 12 月 29 日披露，攻击者利用与员工凭据有关的漏洞，进入承载 Gemini 模型的独立云测试环境，取得 Gemini 4 Hydrogen 和 Carbon 部分版本的代码副本。Google 称已阻断访问，未发现客户、用户或训练数据被访问，也未发现其他模型受影响；调查仍在进行。这些范围判断来自 Google 本人的公告。",
+          "links": [
+            {
+              "label": "阅读 Google 公告 →",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            }
+          ]
+        },
+        {
+          "title": "Aaron Levie：写代码变快，规划与交付追不上",
+          "summary": "Box CEO Aaron Levie 在 12 月 29 日的长帖中判断，代码编写正成为软件开发中更快的一环；真正紧张的是提前找准客户需求，以及把成果安全、稳定地交到用户手里。他提出产品、设计系统、测试、代码审查和安全基础设施都需适应更快的节奏。这是他的行业判断，不是经测量的普遍规律。",
+          "links": [
+            {
+              "label": "阅读 Levie 原帖 →",
+              "url": "https://x.com/levie/status/2137792466636152922"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "交付速度、开发者信任与可操作的预览",
+      "footnote": "来自 follow-builders 中央 feed（12 月 29 日 06:28 UTC 更新）。观点归属于发帖者；两张配图为原帖或所引用帖的视频缩略图。",
+      "items": [
+        {
+          "title": "Aaron Levie｜让产品与安全流程跟上代码生成",
+          "summary": "Levie 认为，代理加快编码后，产品管理需要更快理解客户问题，测试、审查和安全设施也必须升级，才不会让交付成为新瓶颈。文中的“10 倍”是他的主张，并非实测指标。",
+          "links": [
+            {
+              "label": "查看原帖 →",
+              "url": "https://x.com/levie/status/2137792466636152922"
+            }
+          ]
+        },
+        {
+          "title": "Peter Yang｜开发者信任需要认真回应",
+          "summary": "Peter Yang 针对 Anthropic 近期一次产品变更表达担忧，呼吁负责发布的团队倾听开发者反馈，避免进一步损害信任。他的帖子是个人评论；具体变更的事实与范围不由这条评论证明。",
+          "links": [
+            {
+              "label": "查看原帖 →",
+              "url": "https://x.com/petergyang/status/2137716606306504907"
+            }
+          ]
+        },
+        {
+          "title": "Thariq｜手机上的 iOS 应用预览",
+          "summary": "Thariq 转发 OpenAI Developers 的演示，指出 Codex Cloud 在浏览器中使用兼容 iOS 的运行环境，可在手机上描述应用、查看实时预览并迭代，无须先配置 Xcode 来看预览。该演示并不等同于完成原生应用签名与上架。",
+          "links": [
+            {
+              "label": "查看 Thariq 原帖 →",
+              "url": "https://x.com/trq212/status/2137766204886409402"
+            },
+            {
+              "label": "查看 OpenAI 演示 →",
+              "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+            }
+          ],
+          "media": [
+            {
+              "src": "assets/2026-12-30/trq212-2137766204886409402-0.jpg",
+              "width": 800,
+              "height": 450,
+              "alt": "Codex Cloud 的 iOS 应用实时预览演示缩略图"
+            }
+          ]
+        },
+        {
+          "title": "Guillermo Rauch｜AI Gateway 自动路由上线",
+          "summary": "Vercel CEO Guillermo Rauch 转发其开发者账号的发布帖。Vercel 官方更新称，AI Gateway 的自动路由会按任务级别选择模型，并考虑缓存成本、维持会话亲和性；实际质量与成本仍需按自己的请求验证。",
+          "links": [
+            {
+              "label": "查看原帖 →",
+              "url": "https://x.com/rauchg/status/2137596984689316162"
+            },
+            {
+              "label": "阅读 Vercel 更新 →",
+              "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+            }
+          ]
+        },
+        {
+          "title": "Zara Zhang｜展示可打印的年度回顾作品",
+          "summary": "Zara Zhang 分享创作者用 Pomelo 制作的“2026 Wrapped”收据式网页和演示视频。她称作品在 Instagram 获得约 18 万次浏览；这里将该数字保留为发帖者自述，没有独立流量核验。",
+          "links": [
+            {
+              "label": "查看作品演示 →",
+              "url": "https://x.com/zarazhangrui/status/2137782433961726059"
+            }
+          ],
+          "media": [
+            {
+              "src": "assets/2026-12-30/zarazhangrui-2137782433961726059-0.jpg",
+              "width": 800,
+              "height": 477,
+              "alt": "2026 Wrapped 收据式网页的视频缩略图"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "news",
+      "layout": "rss",
+      "label": "产品与阅读",
+      "title": "官方技术案例与本周延伸阅读",
+      "footnote": "OpenAI 条目来自开发者原文；AIGC Weekly 是二次汇编，具体结论应回看周刊所引原始资料。",
+      "items": [
+        {
+          "title": "OpenAI 展示 3D 场景中的声音生成与编排",
+          "summary": "OpenAI 开发者博客 12 月 29 日展示了使用 ChatGPT、Codex 和 GPT-6.3 Astra 为交互式 3D 世界生成音效、环境声与对白的案例。文章描述了用音频理解复听并调整素材，以及在浏览器 Web Audio API 中按场景混合声音；案例是演示，不能据此推断所有场景的制作质量。",
+          "links": [
+            {
+              "label": "阅读开发者文章 →",
+              "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+            }
+          ],
+          "source": "OpenAI Developers",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "Agili 的 AIGC 周刊（Y26W51）",
+          "summary": "12 月 29 日发布的本期周刊回顾 Claude 5.6、模型研究限制、行为式许可，以及轻量推理和开源模型动态。此处仅作延伸阅读，未把周刊概述当作独立验证。",
+          "source": "AIGC Weekly",
+          "publishedAt": "2026-12-29",
+          "url": "https://aigc-weekly.agi.li/weekly/Y26W51",
+          "links": [
+            {
+              "label": "阅读本期周刊 →",
+              "url": "https://aigc-weekly.agi.li/weekly/Y26W51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "本地创作、检索上下文与开放软件",
+      "footnote": "12 月 30 日 GitHub Trending 当日榜快照；星标和分叉数由仓库 API 读取，会随时间变化。上榜并不代表今天首次发布。",
+      "items": [
+        {
+          "title": "shinyobjectz/raea",
+          "summary": "项目自述可让代理用 React 与 TypeScript 编写视频、动态图形、3D 和游戏，并在用户自己的 GPU 上渲染；README 提醒 Linux 与 Windows 版本仍有不稳定之处。",
+          "url": "https://github.com/shinyobjectz/raea",
+          "owner": "shinyobjectz",
+          "repoName": "raea",
+          "stars": 7890,
+          "forks": 599,
+          "language": "TypeScript",
+          "avatar": "assets/2026-12-30/avatar-shinyobjectz.jpg"
+        },
+        {
+          "title": "infiniflow/ragflow",
+          "summary": "项目把 RAGFlow 定位为面向代理的检索与上下文基础设施，提供文档解析、检索和知识工作流能力；具体效果需以自己的数据集评估。",
+          "url": "https://github.com/infiniflow/ragflow",
+          "owner": "infiniflow",
+          "repoName": "ragflow",
+          "stars": 96705,
+          "forks": 11856,
+          "language": "Go",
+          "avatar": "assets/2026-12-30/avatar-infiniflow.jpg"
+        },
+        {
+          "title": "HeyPuter/everything",
+          "summary": "Puter 社区以开放源码方式重建多类软件；仓库涵盖办公、设计等应用方向。今天进入 Trending，但不是一项新的模型发布。",
+          "url": "https://github.com/HeyPuter/everything",
+          "owner": "HeyPuter",
+          "repoName": "everything",
+          "stars": 17607,
+          "forks": 1695,
+          "language": "JavaScript",
+          "avatar": "assets/2026-12-30/avatar-heyputer.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "把速度收益变成可验证的交付能力",
+      "intro": "<h2>先划清权限，再缩短反馈周期</h2><p class=\"text-body\">Google 公告提示模型资产所在的测试环境同样需要凭据与访问边界；Levie 的观点则把注意力引向代码生成之后的产品判断和安全上线。编辑建议：给代理工作流记录访问范围、审查责任、上线回滚点与用户反馈，再比较它是否真的缩短了完整交付时间。</p><div style=\"margin-top:10px;\"><a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\" target=\"_blank\" class=\"vitem-link\">阅读 Google 公告 →</a> <a href=\"https://x.com/levie/status/2137792466636152922\" target=\"_blank\" class=\"vitem-link\">查看 Levie 讨论 →</a></div>",
+      "items": [
+        {
+          "title": "今天可做",
+          "summary": "挑一条代理辅助开发流程，测量从需求确认到安全上线的总时间，并记录一次权限审查和一次回滚演练。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google｜测试环境未经授权的数据外流公告",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "OpenAI Developers｜3D 世界空间音频案例",
+      "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+    },
+    {
+      "title": "Vercel｜AI Gateway 自动路由更新",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+    },
+    {
+      "title": "GitHub Trending 当日榜",
+      "url": "https://github.com/trending?since=daily"
+    },
+    {
+      "title": "Aaron Levie｜软件交付瓶颈",
+      "url": "https://x.com/levie/status/2137792466636152922"
+    },
+    {
+      "title": "Peter Yang｜开发者信任评论",
+      "url": "https://x.com/petergyang/status/2137716606306504907"
+    },
+    {
+      "title": "Thariq｜iOS 预览评论",
+      "url": "https://x.com/trq212/status/2137766204886409402"
+    },
+    {
+      "title": "OpenAI Developers｜iOS 预览演示",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
+      "title": "Guillermo Rauch｜自动路由评论",
+      "url": "https://x.com/rauchg/status/2137596984689316162"
+    },
+    {
+      "title": "Zara Zhang｜年度回顾作品",
+      "url": "https://x.com/zarazhangrui/status/2137782433961726059"
+    },
+    {
+      "title": "AIGC Weekly｜Y26W51",
+      "url": "https://aigc-weekly.agi.li/weekly/Y26W51"
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything"
+    }
+  ]
+}
