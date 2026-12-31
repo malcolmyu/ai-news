@@ -14,11 +14,11 @@
 
 ### Bento Style (current standard)
 
-- Accent: `#2563eb` (blue)
-- Background: `#f5f5f4` (warm stone)
+- Accent: `#9f362b` (New Year red)
+- Background: `#f7f4ef` (warm paper)
 - Card background: `#ffffff`
-- Text primary: `#1c1c1c`, secondary: `#6b6b6b`, muted: `#8b8b8b`
-- Border: `#e8e8e6`
+- Text primary: `#2b2523`, secondary: `#645b55`, muted: `#776d65`
+- Border: `#e6ddd2`
 - Card border-radius: 14px
 - Font: Inter only (weights 300/400/500/600)
 - Shared stylesheet: `docs/styles.css`

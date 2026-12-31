@@ -76,13 +76,13 @@ ai-news/
 ## 设计系统变量
 
 ```css
---accent: #2563eb;           /* Electric Blue */
---bg-primary: #f5f5f4;       /* 页面背景 */
+--accent: #9f362b;           /* New Year red */
+--bg-primary: #f7f4ef;       /* 页面背景 */
 --bg-secondary: #fafaf8;     /* 卡片底色（暖白） */
---text-primary: #1c1c1c;
---text-secondary: #4a4a4a;
---text-muted: #8b8b8b;
---border: #e8e8e6;
+--text-primary: #2b2523;
+--text-secondary: #4d443e;
+--text-muted: #776d65;
+--border: #e6ddd2;
 --radius-sm: 12px;           /* 实际卡片 border-radius 用 12px */
 ```
 
