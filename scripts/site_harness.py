@@ -22,12 +22,7 @@ AGENTS_DIR = DOCS / "agents"
 DAILY_DIR = DOCS / "daily"
 RESEARCH_DIR = DOCS / "research"
 INDEX = DOCS / "index.html"
-ASSET_VERSION = "20270101a"
-# Cache-bust shared assets both for existing articles and for a producer that
-# copied yesterday's shell. Limit the migration to href/src, not article text.
-SHARED_ASSET_REF = re.compile(
-    r"""((?:href|src)=["'](?:\.\.?/)?(?:styles\.css|site\.js|search\.js))(?:\?v=[^"']+)?(["'])"""
-)
+ASSET_VERSION = "20260531f"
 RETIRED_PATHS = (
     DOCS / "thinking",
     DOCS / "plans",
@@ -511,21 +506,6 @@ def replace_section(content: str, section_id: str, replacement: str) -> str:
     return re.sub(pattern, rf"\1\n{replacement}\n\2", content, count=1, flags=re.S)
 
 
-def version_shared_assets(content: str) -> str:
-    return SHARED_ASSET_REF.sub(
-        lambda match: f"{match[1]}?v={ASSET_VERSION}{match[2]}", content
-    )
-
-
-def sync_shared_assets() -> None:
-    """Keep old and new article headers on the same cache-busted theme."""
-    for path in (INDEX, *DAILY_DIR.glob("*.html"), *RESEARCH_DIR.glob("*.html")):
-        original = read_text(path)
-        updated = version_shared_assets(original)
-        if original != updated:
-            write_text(path, updated)
-
-
 def update_homepage() -> None:
     daily_items = load_daily_items()
     research_items = load_research_items()
@@ -540,7 +520,7 @@ def update_homepage() -> None:
 
     research_fragment = render_research_homepage(research_items)
     content = replace_between(content, HOMEPAGE_RESEARCH_START, HOMEPAGE_RESEARCH_END, research_fragment)
-    write_text(INDEX, version_shared_assets(content))
+    write_text(INDEX, content)
     print(f"Updated homepage: {len(daily_items)} daily items, {len(research_items)} research reports")
 
 
@@ -639,8 +619,6 @@ def validate() -> int:
             errors.append(f"{rel}: does not end with </html>")
         if re.search(r"<style\b.*?\d+\|\.", content, flags=re.S):
             errors.append(f"{rel}: style block contains read_file line prefixes")
-        if path.parent in {DOCS, DAILY_DIR, RESEARCH_DIR} and version_shared_assets(content) != content:
-            errors.append(f"{rel}: stale shared asset version; run npm run site:update")
         if "search.js" in content and "site.js" not in content:
             errors.append(f"{rel}: missing shared site.js")
         if path.parent in {DAILY_DIR, RESEARCH_DIR} and path.name != "archive.html":
@@ -662,7 +640,7 @@ def validate() -> int:
                     errors.append(f"{rel}: missing {marker}")
 
     styles = read_text(DOCS / "styles.css") if (DOCS / "styles.css").exists() else ""
-    for token in ("--accent: #9f362b", "--bg-primary: #f7f4ef", "--text-primary: #2b2523", "--border: #e6ddd2", "--radius-lg: 14px"):
+    for token in ("--accent: #2563eb", "--bg-primary: #f5f5f4", "--text-primary: #1c1c1c", "--border: #e8e8e6", "--radius-lg: 14px"):
         if token not in styles:
             errors.append(f"docs/styles.css: missing token {token}")
     for token in (".image-lightbox", "object-fit: cover", "body.image-lightbox-open"):
@@ -760,7 +738,6 @@ def main() -> int:
     if args.command == "update-all":
         update_homepage()
         update_archives()
-        sync_shared_assets()
         return 0
     if args.command == "validate":
         return validate()

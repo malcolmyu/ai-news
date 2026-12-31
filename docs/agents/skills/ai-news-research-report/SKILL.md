@@ -82,9 +82,9 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 所有报告必须：
 
 **基本结构要求：**
-1. **bento 浅色布局**（暖灰底 `#f7f4ef`、白卡 14px 圆角、4 列网格）
+1. **bento 浅色布局**（暖灰底 `#f5f5f4`、白卡 14px 圆角、4 列网格）
 2. **包含统一 header**（与首页一致的 `.header` + 导航 + 搜索入口），放在 `.bento` 容器外部。禁止使用 `.nav-back`。
-3. **包含参考来源节**（点击链接，`color:#9f362b`）
+3. **包含参考来源节**（点击链接，`color:#2563eb`）
 4. **同步更新** 首页 `docs/index.html`、归档页 `docs/research/archive.html`
 5. **手写 HTML**，不使用 SSR pipeline
 6. **结尾包含「与你的场景」或「Why This Matters」关联卡片**（span-4 带 `.card-highlight` 底纹）
@@ -92,7 +92,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 **⚠️ 创建新报告时：不要从零写 CSS。** 使用 `scripts/site_harness.py` 的共享 shell/header/search/modal 结构，页面主体只写 `.bento` 内的语义卡片。通用样式缺失时优先补 `docs/styles.css`，只有一次性页面特效才允许局部 `<style>`。
 
 **共享设计 token 已由 `docs/styles.css` 管理：**
-- 背景 `--bg-primary: #f7f4ef`、正文 `--text-body: #4d443e`、卡片 `--bg-card: #fff`、边框 `--border: #e6ddd2`、强调 `--accent: #9f362b`
+- 背景 `--bg-primary: #f5f5f4`、正文 `--text-body: #4a4a4a`、卡片 `--bg-card: #fff`、边框 `--border: #e8e8e6`、强调 `--accent: #2563eb`
 - h1/h2/h3、`.label-sm`、`.text-body`、`.text-muted`、`.stat-row`、`.quote`、`.card-highlight`、`.vlist`、`.vitem`、`.vitem-gallery` 已经全站共享
 - 页面可用 inline tag 色彩表达局部语义，但不要重复定义已有组件 class
 
@@ -168,7 +168,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
   </div>
 </div>
 ```
-- `.vitem` 自带 `#fafafa` 背景 + `#e6ddd2` 边框 + 10px 圆角
+- `.vitem` 自带 `#fafafa` 背景 + `#e8e8e6` 边框 + 10px 圆角
 - `.vitem-icon` 默认 24×24 灰底圆角方块，可覆盖 `style="background:rgba(...,0.12);color:#..."` 换色
 - `.vitem` 可设 `flex:1` 实现多列并排（如理想管线步骤②+③）
 - `.vitem` 可覆盖 `background` / `border` 做行着色（管线设计示例）
@@ -184,9 +184,9 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 **模式 1 — 纯文本 vitem（无图，适合 GitHub Trending / 列表项）：**
 ```css
 .vlist { display: flex; flex-direction: column; gap: 10px; }
-.vitem { background: #fafafa; border: 1px solid #e6ddd2; border-radius: 12px; padding: 16px; }
-.vitem-title { font-size: 13px; font-weight: 600; color: #2b2523; margin-bottom: 4px; }
-.vitem-desc { font-size: 12px; color: #645b55; line-height: 1.6; }
+.vitem { background: #fafafa; border: 1px solid #e8e8e6; border-radius: 12px; padding: 16px; }
+.vitem-title { font-size: 13px; font-weight: 600; color: #1c1c1c; margin-bottom: 4px; }
+.vitem-desc { font-size: 12px; color: #6b6b6b; line-height: 1.6; }
 ```
 
 **模式 2 — 图文 vitem（图片嵌入内容流，适合 Builder 动态 / 深度分析）：**
@@ -196,8 +196,8 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 .vitem-gallery.cols-2 { grid-template-columns: 1fr 1fr; }
 .vitem-gallery.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
 .vitem-gallery img { max-width: 100%; border-radius: 8px; display: block; }
-.vitem-link { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #9f362b; text-decoration: none; font-weight: 500; padding: 5px 10px; background: rgba(37,99,235,0.06); border-radius: 8px; }
-.vitem-quote { background: rgba(37,99,235,0.04); border-left: 3px solid rgba(37,99,235,0.3); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 11px; color: #4d443e; line-height: 1.5; margin-top: 8px; }
+.vitem-link { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #2563eb; text-decoration: none; font-weight: 500; padding: 5px 10px; background: rgba(37,99,235,0.06); border-radius: 8px; }
+.vitem-quote { background: rgba(37,99,235,0.04); border-left: 3px solid rgba(37,99,235,0.3); padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 11px; color: #4a4a4a; line-height: 1.5; margin-top: 8px; }
 ```
 
 **模式 2 HTML 结构：**
@@ -229,7 +229,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
   <strong>关键设计：</strong>Data vs Instance 分离模式 — Data 对象无状态、可多实例共享。<strong>Weights（权重）</strong>... 
 </div>
 ```
-- 左 3px `#9f362b` 蓝色竖线 + 圆角右边界
+- 左 3px `#2563eb` 蓝色竖线 + 圆角右边界
 - 引用内 `**加粗**` 高亮要点
 
 #### 数据表格（table）
@@ -239,8 +239,8 @@ Codex 有两种认证模式，取决于用户的订阅类型：
   <tr><td>.json</td><td>骨骼结构数据（文本）</td><td>较大</td></tr>
 </table>
 ```
-- `th`：小字号大写 `#776d65` 泛灰
-- `td:first-child`：`#2b2523` 加粗（自动）
+- `th`：小字号大写 `#8b8b8b` 泛灰
+- `td:first-child`：`#1c1c1c` 加粗（自动）
 - 最后一行无下边框
 
 #### 能力矩阵（table 替代 comp-grid）
@@ -262,7 +262,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 ```html
 <div class="dots-row">
   <span class="tag">普通标签</span>
-  <span class="tag" style="background:rgba(37,99,235,0.08);color:#9f362b;">强调标签</span>
+  <span class="tag" style="background:rgba(37,99,235,0.08);color:#2563eb;">强调标签</span>
   <span class="tag" style="background:rgba(16,185,129,0.08);color:#10b981;">可用</span>
   <span class="tag" style="background:rgba(245,158,11,0.08);color:#f59e0b;">有限</span>
   <span class="tag" style="background:rgba(239,68,68,0.08);color:#ef4444;">不可用</span>
@@ -318,19 +318,19 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 - h3: `14px` / `font-weight: 600` / `margin-bottom: 6px`
 - h1 居中 `.label-sm` 上间距：`margin-bottom: 4px`
 - `.label-sm`: `11px` / `600` / `letter-spacing: 0.02em` / `margin-bottom: 8px`（非大写，由 styles.css 统一定义）
-- `.text-body`: `13px` / `#4d443e` / `line-height: 1.6`
-- `.text-muted`: `12px` / `#776d65`
-- `.stat-num`: `26px` / `500` / **颜色 `#2b2523`**（不要用 accent 蓝）
-- `.stat-label`: `11px` / `#776d65`
+- `.text-body`: `13px` / `#4a4a4a` / `line-height: 1.6`
+- `.text-muted`: `12px` / `#8b8b8b`
+- `.stat-num`: `26px` / `500` / **颜色 `#1c1c1c`**（不要用 accent 蓝）
+- `.stat-label`: `11px` / `#8b8b8b`
 
 **配色：**
-- 背景：`#f7f4ef`
-- 卡片：`#fff` / `border: 1px solid #e6ddd2` / `border-radius: 14px`
-- 强调色：`#9f362b`（hover/link/accent tag，全局 accent。⚠️ 与 style-check.sh 同步
-- 中灰文字：`#645b55`（副标题、内联描述）
-- 浅灰文字：`#776d65`（label、muted）
-- 正文：`#4d443e`
-- 强调标签：`rgba(37,99,235,0.08)` 底 + `#9f362b` 字
+- 背景：`#f5f5f4`
+- 卡片：`#fff` / `border: 1px solid #e8e8e6` / `border-radius: 14px`
+- 强调色：`#2563eb`（hover/link/accent tag，全局 accent。⚠️ 与 style-check.sh 同步
+- 中灰文字：`#6b6b6b`（副标题、内联描述）
+- 浅灰文字：`#8b8b8b`（label、muted）
+- 正文：`#4a4a4a`
+- 强调标签：`rgba(37,99,235,0.08)` 底 + `#2563eb` 字
 - 可用标签：`rgba(16,185,129,0.08)` 底 + `#10b981` 字
 - 有限标签：`rgba(245,158,11,0.08)` 底 + `#f59e0b` 字
 - 不可用标签：`rgba(239,68,68,0.08)` 底 + `#ef4444` 字
@@ -361,12 +361,12 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 <defs>
   <filter id="s"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.06"/></filter>
   <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-    <path d="M 0 0 L 10 5 L 0 10 z" fill="#9f362b"/>
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
   </marker>
 </defs>
 ```
 
-配色：主强调 `#9f362b`、橙色 `#c4842f`、红色 `#d1453b`、灰色 `#d0d0d0`/`#776d65`
+配色：主强调 `#2563eb`、橙色 `#c4842f`、红色 `#d1453b`、灰色 `#d0d0d0`/`#8b8b8b`
 
 ### Phase 4: 参考来源节
 
@@ -376,8 +376,8 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 <div class="card span-4">
   <div class="divider"></div>
   <div class="text-muted" style="text-align:center;font-size:11px;line-height:1.8;">
-    <div style="margin-bottom:6px;font-weight:500;color:#645b55;">📚 参考来源</div>
-    <a href="ORIGINAL_URL" target="_blank" style="color:#9f362b;text-decoration:none;">原文标题</a>
+    <div style="margin-bottom:6px;font-weight:500;color:#6b6b6b;">📚 参考来源</div>
+    <a href="ORIGINAL_URL" target="_blank" style="color:#2563eb;text-decoration:none;">原文标题</a>
     <br>
     作者 · 出处 · 日期
   </div>
@@ -386,7 +386,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 
 必须：
 - 链接 `target="_blank"`
-- 链接颜色 `#9f362b` + `text-decoration:none`
+- 链接颜色 `#2563eb` + `text-decoration:none`
 - 行高 `1.8`，字号 `11px`
 - 综合调研报告放多个工具链接，用 `·` 分隔
 
@@ -428,7 +428,7 @@ Codex 有两种认证模式，取决于用户的订阅类型：
 **关键设计约束：每个内容 section 都必须直接嵌入原文跳转链接。** 链接按钮样式统一：
 ```html
 <div style="margin-top:10px;">
-  <a href="URL" target="_blank" style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#9f362b;text-decoration:none;font-weight:500;padding:6px 12px;background:rgba(37,99,235,0.06);border-radius:8px;">📱 查看原文 →</a>
+  <a href="URL" target="_blank" style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#2563eb;text-decoration:none;font-weight:500;padding:6px 12px;background:rgba(37,99,235,0.06);border-radius:8px;">📱 查看原文 →</a>
 </div>
 ```
 用户明确要求「每个 section 都直接增加链接到对应文章的可点击跳转方式（因为大部分我们需要看原文）」——这不是建议，是硬性约束。
@@ -1150,13 +1150,13 @@ grep -c '[\\x{4e00}-\\x{9fff}]' diagram.html
 
 ### ⛔ 修改 styles.css 后 style-check.sh 检查项未同步 — push 被阻断（高发）
 
-**症状：** 修改了 `docs/styles.css` 中的 accent 色值（如从 `#9f362b` → `#9f362b`）后，`bash .github/style-check.sh .` 报错 `✗ Accent color #9f362b defined`，push 被阻断。
+**症状：** 修改了 `docs/styles.css` 中的 accent 色值（如从 `#2563eb` → `#2563eb`）后，`bash .github/style-check.sh .` 报错 `✗ Accent color #2563eb defined`，push 被阻断。
 
-**根因：** `.github/style-check.sh` 硬编码检查 `grep -q '#9f362b' docs/styles.css`。任何全局 CSS token 变更后，必须同步更新检查脚本中的对应 grep 行。
+**根因：** `.github/style-check.sh` 硬编码检查 `grep -q '#2563eb' docs/styles.css`。任何全局 CSS token 变更后，必须同步更新检查脚本中的对应 grep 行。
 
 **修复流程：**
 1. `git add docs/styles.css`
-2. 搜索 style-check.sh 中所有旧色值引用：`grep '#9f362b' .github/style-check.sh`
+2. 搜索 style-check.sh 中所有旧色值引用：`grep '#2563eb' .github/style-check.sh`
 3. 批量替换为新色值
 4. `git add .github/style-check.sh`（与 styles.css 同一次 commit）
 

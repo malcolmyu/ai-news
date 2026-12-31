@@ -235,17 +235,17 @@ bold "【Design System (docs/styles.css)】"
 
 if [ -f docs/styles.css ]; then
   # Verify key design tokens are present
-  grep -q '#9f362b' docs/styles.css 2>/dev/null
-  check "Accent color #9f362b defined"
+  grep -q '#2563eb' docs/styles.css 2>/dev/null
+  check "Accent color #2563eb defined"
 
-  grep -q '#f7f4ef' docs/styles.css 2>/dev/null
-  check "Background color #f7f4ef defined"
+  grep -q '#f5f5f4' docs/styles.css 2>/dev/null
+  check "Background color #f5f5f4 defined"
 
-  grep -q '#2b2523' docs/styles.css 2>/dev/null
-  check "Text primary #2b2523 defined"
+  grep -q '#1c1c1c' docs/styles.css 2>/dev/null
+  check "Text primary #1c1c1c defined"
 
-  grep -q '#e6ddd2' docs/styles.css 2>/dev/null
-  check "Border color #e6ddd2 defined"
+  grep -q '#e8e8e6' docs/styles.css 2>/dev/null
+  check "Border color #e8e8e6 defined"
 
   grep -q '#fff.*card\|--bg-card.*#fff' docs/styles.css 2>/dev/null
   check "Card background #fff (via --bg-card)"
@@ -341,10 +341,10 @@ else
       green "    \xE2\x9C\x93 Uses shared styles.css"
     else
       # Legacy: hardcoded value checks for files without shared stylesheet
-      if grep -q '#f7f4ef' "$REPORT" 2>/dev/null; then
+      if grep -q '#f5f5f4' "$REPORT" 2>/dev/null; then
         :
       else
-        warn "$BASENAME: background color does not match #f7f4ef"
+        warn "$BASENAME: background color does not match #f5f5f4"
       fi
       if grep -q 'border-radius.*14px' "$REPORT" 2>/dev/null; then
         :
