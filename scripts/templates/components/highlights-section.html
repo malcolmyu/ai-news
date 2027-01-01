@@ -1,8 +1,14 @@
 <section class="card span-4">
   <div class="label-sm">{{ block.label }}</div>
+  {% if block.title %}
+  <h2>{{ block.title }}</h2>
+  {% endif %}
   <div class="grid-2">
     {% for item in block['items'] %}
     <div class="feature-card">
+      {% if item.title %}
+      <div class="vitem-title">{{ item.title }}</div>
+      {% endif %}
       {% if '<' in item.summary %}
       <p>{{ item.summary | safe }}</p>
       {% else %}
