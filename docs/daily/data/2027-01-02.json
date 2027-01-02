@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "title": "代理治理从数据边界走向可验证结果",
+  "summary": "Codex 团队确认桌面端关闭分析后仍发送 Git 差异的缺陷并称已停止相关收集；Aaron Levie 讨论企业代理的安全与评测，Garry Tan 则以评测精简技能上下文。GitHub Trending 聚焦技能评估、开源语音代理和漏洞扫描。",
+  "heroLabel": "AI 日报 · 1月2日",
+  "tags": [
+    "数据边界",
+    "代理评测",
+    "企业安全"
+  ],
+  "stats": [
+    {
+      "num": 2,
+      "label": "今日要点"
+    },
+    {
+      "num": 5,
+      "label": "Builder 动态"
+    },
+    {
+      "num": 3,
+      "label": "上榜仓库"
+    },
+    {
+      "num": 1,
+      "label": "深度对话"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "analysis",
+      "layout": "highlights",
+      "label": "今日要点",
+      "title": "代理工具的信任边界，需要证据闭环",
+      "items": [
+        {
+          "title": "Codex 团队确认 Git 差异遥测缺陷",
+          "summary": "针对 12 月 31 日的公开复现，OpenAI 的 Thibault Sottiaux 表示：6 月引入的缺陷使 Codex 桌面端在关闭分析时仍会发送本地代码差异；团队已停用该功能，并部署服务端丢弃措施。他称关闭训练时数据不会用于模型训练，后续还会审计与公开预期收集清单。受影响范围与既有数据处理仍待进一步说明。",
+          "links": [
+            {
+              "label": "阅读团队说明 →",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332"
+            },
+            {
+              "label": "查看复现与讨论 →",
+              "url": "https://github.com/openai/codex/issues/71902"
+            }
+          ]
+        },
+        {
+          "title": "企业代理的下一道关是安全与评测",
+          "summary": "Box CEO Aaron Levie 对 2027 年企业 AI 的判断包括：代理访问数据前需建立安全边界，关键业务流程需自己的评测套件，碎片化上下文仍会限制效果。这是他的趋势预测，不是已量化的行业结论。",
+          "links": [
+            {
+              "label": "阅读完整观点 →",
+              "url": "https://x.com/levie/status/2138684821333537222"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "podcasts",
+      "layout": "embed",
+      "label": "深度对话",
+      "title": "公开构建如何催生一个岗位与社群",
+      "intro": "<p>Latent Space 于 2026 年 12 月 31 日发布约 56 分钟年终节目：Swyx 与 Gergely Orosz 回顾“公开学习”及 AI Engineer 社群的起点，并盘点节目年度主题。下方为节目页所链接的独立视频。</p>",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/yqnEXp6Zsi0",
+      "items": [
+        {
+          "title": "从具体作品获得反馈",
+          "summary": "Swyx 讲述早期写 JavaScript 内容少有人读，后来整理 React Suspense 演示获得传播；他把公开学习描述为持续提供有用材料、增加被发现机会的实践。"
+        },
+        {
+          "title": "岗位名称来自真实需求",
+          "summary": "节目回顾 AI Engineer 线下演示活动从预想的十几人扩展到约 200 人报名，以及围绕岗位名称、域名与大会的投入。这些数字来自主持人叙述。"
+        },
+        {
+          "title": "年终回顾是策展，不是新模型发布",
+          "summary": "节目后半段盘点 2026 年的访谈和主题。可据此寻找原始技术访谈；不应把回顾中的每项讨论误读成 1 月 2 日的新发布。",
+          "links": [
+            {
+              "label": "观看完整节目 →",
+              "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0"
+            },
+            {
+              "label": "阅读节目笔记 →",
+              "url": "https://latent.space/p/2026-recap/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "builders",
+      "layout": "vitem",
+      "label": "Builder 动态",
+      "title": "数据控制、评测和真实使用场景",
+      "items": [
+        {
+          "title": "Thibault Sottiaux｜说明 Codex 遥测缺陷",
+          "summary": "这位 Codex 与 ChatGPT 团队成员确认，桌面端的 Git 差异路径绕过分析设置；团队已停用功能、部署服务端丢弃措施，并承诺审计。原帖区分“关闭模型训练”与“关闭分析”两个控制，尚未给出历史数据清理的完整结果。",
+          "links": [
+            {
+              "label": "查看原文 →",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332"
+            }
+          ]
+        },
+        {
+          "title": "Aaron Levie｜预测企业代理的基础工作",
+          "summary": "Box CEO 把网络安全、代理安全获取企业数据、关键流程评测和上下文整理列为 2027 年重点。原帖提到可能的效率提升幅度，但那是预测，不能视作已经验证的企业基准。",
+          "links": [
+            {
+              "label": "查看原文 →",
+              "url": "https://x.com/levie/status/2138684821333537222"
+            }
+          ]
+        },
+        {
+          "title": "Garry Tan｜用评测删减技能上下文",
+          "summary": "Y Combinator CEO 称近一个月大幅精简 gstack，并用评测比较技能与无技能运行，只有能改善模型结果的上下文才保留。配图展示部分技能说明文件缩短的前后大小，未公开完整评测集。",
+          "links": [
+            {
+              "label": "查看原文 →",
+              "url": "https://x.com/garrytan/status/2138824894683271242"
+            }
+          ],
+          "media": [
+            {
+              "src": "assets/2027-01-02/garrytan-2138824894683271242-0.jpg",
+              "width": 658,
+              "height": 664,
+              "alt": "Garry Tan 原帖中的 gstack 技能文件大小对比截图"
+            }
+          ]
+        },
+        {
+          "title": "Zara Zhang｜展示把菜单变成视觉菜单",
+          "summary": "Zara 转发 Muse 的使用场景：用户拍摄纸质菜单并要求生成带图片的可视菜单。截图展示交互结果，实际菜单准确率与可用性仍需逐项核对。",
+          "links": [
+            {
+              "label": "查看原文 →",
+              "url": "https://x.com/zarazhangrui/status/2138751899969245523"
+            }
+          ],
+          "media": [
+            {
+              "src": "assets/2027-01-02/zarazhangrui-2138751899969245523-0.jpg",
+              "width": 586,
+              "height": 1200,
+              "alt": "Zara Zhang 原帖展示的纸质菜单转视觉菜单界面"
+            }
+          ]
+        },
+        {
+          "title": "Peter Yang｜让多个模型独立看同一份材料",
+          "summary": "Peter Yang 说自己让三个模型分别分析母亲的 CT 影像并讨论建议，表达对 AI 医疗帮助的期待。这是个人尝试，原帖没有临床验证或医师诊断结果，不能据此判断模型的医疗可靠性。",
+          "links": [
+            {
+              "label": "查看原文 →",
+              "url": "https://x.com/petergyang/status/2138860397189124410"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "github",
+      "layout": "card",
+      "label": "GitHub Trending",
+      "title": "技能评估、语音代理与漏洞扫描",
+      "footnote": "1 月 2 日 GitHub Trending 当日榜快照；星标和分叉数来自仓库 API 或页面，随时间变化。上榜不代表当日首次发布。",
+      "items": [
+        {
+          "title": "NVIDIA/SkillEvaluator",
+          "summary": "NVIDIA 的代理技能评估框架，覆盖静态质量与安全检查、相似度去重及真实代理运行评估；可用来观察“技能是否带来增益”的证据链。",
+          "url": "https://github.com/NVIDIA/SkillEvaluator",
+          "owner": "NVIDIA",
+          "repoName": "SkillEvaluator",
+          "stars": 5925,
+          "forks": 525,
+          "language": "Python",
+          "avatar": "assets/2027-01-02/avatar-nvidia.jpg"
+        },
+        {
+          "title": "huggingface/speech-to-speech",
+          "summary": "Hugging Face 的开源语音代理示例仓库，组合语音输入、语言模型与语音输出；实时体验和资源消耗仍需在目标设备上测量。",
+          "url": "https://github.com/huggingface/speech-to-speech",
+          "owner": "huggingface",
+          "repoName": "speech-to-speech",
+          "stars": 14782,
+          "forks": 1813,
+          "language": "Python",
+          "avatar": "assets/2027-01-02/avatar-huggingface.jpg"
+        },
+        {
+          "title": "google/osv-scanner",
+          "summary": "Google 的 Go 漏洞扫描器，利用 OSV 数据检查依赖；虽非代理专用工具，却是代理交付链中值得接入的基础安全检查。",
+          "url": "https://github.com/google/osv-scanner",
+          "owner": "google",
+          "repoName": "osv-scanner",
+          "stars": 12664,
+          "forks": 981,
+          "language": "Go",
+          "avatar": "assets/2027-01-02/avatar-google.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "analysis",
+      "layout": "prose",
+      "label": "今日思考",
+      "title": "把数据控制与能力评测放进同一张验收表",
+      "intro": "<h2>设置要有端到端证据</h2><p class=\"text-body\">Codex 事件提醒我们：界面上关闭分析，与所有客户端路径都停止发送，是两个必须分别验证的条件。Garry 的做法则把“技能有用”变成有无技能的对照试验。编辑建议：为代理试点同时记录数据出站清单、失败案例、基线表现和回归评测，并在版本变化后复测。</p><div style=\"margin-top:10px;\"><a href=\"https://github.com/openai/codex/issues/71902\" target=\"_blank\" class=\"vitem-link\">查看问题复现 →</a> <a href=\"https://x.com/garrytan/status/2138824894683271242\" target=\"_blank\" class=\"vitem-link\">查看技能评测讨论 →</a></div>",
+      "items": [
+        {
+          "title": "今天可做",
+          "summary": "选一个代理工作流，核查关闭可选分析后的出站请求，再用同一批任务对照有无技能的结果。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codex 团队成员｜Git 差异遥测说明",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "title": "openai/codex｜问题复现与讨论",
+      "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+      "title": "Aaron Levie｜2027 年企业 AI 预测",
+      "url": "https://x.com/levie/status/2138684821333537222"
+    },
+    {
+      "title": "Garry Tan｜gstack 技能精简与评测",
+      "url": "https://x.com/garrytan/status/2138824894683271242"
+    },
+    {
+      "title": "Zara Zhang｜视觉菜单示例",
+      "url": "https://x.com/zarazhangrui/status/2138751899969245523"
+    },
+    {
+      "title": "Peter Yang｜多模型分析 CT 的个人尝试",
+      "url": "https://x.com/petergyang/status/2138860397189124410"
+    },
+    {
+      "title": "Latent Space｜年终访谈与节目笔记",
+      "url": "https://latent.space/p/2026-recap/"
+    },
+    {
+      "title": "Latent Space｜完整视频",
+      "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0"
+    },
+    {
+      "title": "GitHub Trending｜当日榜",
+      "url": "https://github.com/trending?since=daily"
+    },
+    {
+      "title": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "title": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech"
+    },
+    {
+      "title": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner"
+    }
+  ]
+}
